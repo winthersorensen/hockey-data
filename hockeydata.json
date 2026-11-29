@@ -1,5 +1,5 @@
 {
-  "hentet_utc": "2026-11-29T17:00:40+00:00",
+  "hentet_utc": "2026-11-29T18:37:29+00:00",
   "rækker": [
     {
       "id": "metal-ligaen",
@@ -26926,18 +26926,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-herlev-herning-2026-09-13-76490",
-          "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-herlev-herning-2026-09-13-76490",
-          "kampstart_lokal": "2026-09-13T12:35",
-          "hjemme": "Herlev",
-          "ude": "Herning",
-          "status": "afsluttet",
-          "mål_hjemme": 4,
-          "mål_ude": 2,
-          "periodekode": null
-        },
-        {
           "id": "dk-rungsted-esbjerg-2026-09-13-76488",
           "dato": "2026-09-13",
           "kilde": "https://boxplay.app/da/game/dk-rungsted-esbjerg-2026-09-13-76488",
@@ -26947,6 +26935,18 @@
           "status": "afsluttet",
           "mål_hjemme": 6,
           "mål_ude": 4,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herlev-herning-2026-09-13-76490",
+          "dato": "2026-09-13",
+          "kilde": "https://boxplay.app/da/game/dk-herlev-herning-2026-09-13-76490",
+          "kampstart_lokal": "2026-09-13T12:35",
+          "hjemme": "Herlev",
+          "ude": "Herning",
+          "status": "afsluttet",
+          "mål_hjemme": 4,
+          "mål_ude": 2,
           "periodekode": null
         },
         {
@@ -27382,18 +27382,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-odense-herlev-2026-10-11-76458",
-          "dato": "2026-10-11",
-          "kilde": "https://boxplay.app/da/game/dk-odense-herlev-2026-10-11-76458",
-          "kampstart_lokal": "2026-10-11T13:30",
-          "hjemme": "Odense",
-          "ude": "Herlev",
-          "status": "afsluttet",
-          "mål_hjemme": 4,
-          "mål_ude": 2,
-          "periodekode": null
-        },
-        {
           "id": "dk-herning-gladsaxe-2026-10-11-76457",
           "dato": "2026-10-11",
           "kilde": "https://boxplay.app/da/game/dk-herning-gladsaxe-2026-10-11-76457",
@@ -27402,6 +27390,18 @@
           "ude": "Gladsaxe",
           "status": "afsluttet",
           "mål_hjemme": 12,
+          "mål_ude": 2,
+          "periodekode": null
+        },
+        {
+          "id": "dk-odense-herlev-2026-10-11-76458",
+          "dato": "2026-10-11",
+          "kilde": "https://boxplay.app/da/game/dk-odense-herlev-2026-10-11-76458",
+          "kampstart_lokal": "2026-10-11T13:30",
+          "hjemme": "Odense",
+          "ude": "Herlev",
+          "status": "afsluttet",
+          "mål_hjemme": 4,
           "mål_ude": 2,
           "periodekode": null
         },
@@ -28066,27 +28066,27 @@
           "periodekode": null
         },
         {
-          "id": "dk-herlev-kha-2026-11-29-tbd",
+          "id": "dk-herlev-kha-2026-11-29-76360",
           "dato": "2026-11-29",
-          "kilde": "https://boxplay.app/da/game/dk-herlev-kha-2026-11-29-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-herlev-kha-2026-11-29-76360",
           "kampstart_lokal": "2026-11-29T12:35",
           "hjemme": "Herlev",
           "ude": "KHA",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
+          "status": "afsluttet",
+          "mål_hjemme": 5,
+          "mål_ude": 4,
           "periodekode": null
         },
         {
-          "id": "dk-gentofte-herning-2026-11-29-tbd",
+          "id": "dk-gentofte-herning-2026-11-29-76413",
           "dato": "2026-11-29",
-          "kilde": "https://boxplay.app/da/game/dk-gentofte-herning-2026-11-29-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-gentofte-herning-2026-11-29-76413",
           "kampstart_lokal": "2026-11-29T13:05",
           "hjemme": "Gentofte",
           "ude": "Herning",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
+          "status": "afsluttet",
+          "mål_hjemme": 2,
+          "mål_ude": 1,
           "periodekode": null
         },
         {
@@ -28522,24 +28522,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-gladsaxe-2027-01-10-tbd",
-          "dato": "2027-01-10",
-          "kilde": "https://boxplay.app/da/game/dk-herning-gladsaxe-2027-01-10-tbd",
-          "kampstart_lokal": "2027-01-10T13:30",
-          "hjemme": "Herning",
-          "ude": "Gladsaxe",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-frederikshavn-kha-2027-01-10-tbd",
           "dato": "2027-01-10",
           "kilde": "https://boxplay.app/da/game/dk-frederikshavn-kha-2027-01-10-tbd",
           "kampstart_lokal": "2027-01-10T13:30",
           "hjemme": "Frederikshavn",
           "ude": "KHA",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herning-gladsaxe-2027-01-10-tbd",
+          "dato": "2027-01-10",
+          "kilde": "https://boxplay.app/da/game/dk-herning-gladsaxe-2027-01-10-tbd",
+          "kampstart_lokal": "2027-01-10T13:30",
+          "hjemme": "Herning",
+          "ude": "Gladsaxe",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -28990,24 +28990,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-herlev-2027-02-20-tbd",
-          "dato": "2027-02-20",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-herlev-2027-02-20-tbd",
-          "kampstart_lokal": "2027-02-20T16:00",
-          "hjemme": "Esbjerg",
-          "ude": "Herlev",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-odense-frederikshavn-2027-02-20-tbd",
           "dato": "2027-02-20",
           "kilde": "https://boxplay.app/da/game/dk-odense-frederikshavn-2027-02-20-tbd",
           "kampstart_lokal": "2027-02-20T16:00",
           "hjemme": "Odense",
           "ude": "Frederikshavn",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-esbjerg-herlev-2027-02-20-tbd",
+          "dato": "2027-02-20",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-herlev-2027-02-20-tbd",
+          "kampstart_lokal": "2027-02-20T16:00",
+          "hjemme": "Esbjerg",
+          "ude": "Herlev",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -29129,11 +29129,11 @@
             {
               "placering": 1,
               "hold": "Herning",
-              "kampe": 20,
+              "kampe": 21,
               "sejre": 15,
               "nederlag": 5,
-              "målforskel": 59,
-              "point": 45
+              "målforskel": 58,
+              "point": 46
             },
             {
               "placering": 2,
@@ -29146,21 +29146,21 @@
             },
             {
               "placering": 3,
+              "hold": "Herlev",
+              "kampe": 17,
+              "sejre": 10,
+              "nederlag": 2,
+              "målforskel": 58,
+              "point": 38
+            },
+            {
+              "placering": 4,
               "hold": "Aalborg",
               "kampe": 18,
               "sejre": 11,
               "nederlag": 4,
               "målforskel": 40,
               "point": 38
-            },
-            {
-              "placering": 4,
-              "hold": "Herlev",
-              "kampe": 16,
-              "sejre": 10,
-              "nederlag": 2,
-              "målforskel": 57,
-              "point": 36
             },
             {
               "placering": 5,
@@ -29174,20 +29174,20 @@
             {
               "placering": 6,
               "hold": "Gentofte",
-              "kampe": 15,
+              "kampe": 16,
               "sejre": 9,
               "nederlag": 2,
-              "målforskel": 27,
-              "point": 32
+              "målforskel": 28,
+              "point": 34
             },
             {
               "placering": 7,
               "hold": "KHA",
-              "kampe": 19,
+              "kampe": 20,
               "sejre": 8,
               "nederlag": 7,
-              "målforskel": 20,
-              "point": 31
+              "målforskel": 19,
+              "point": 32
             },
             {
               "placering": 8,
