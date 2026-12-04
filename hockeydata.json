@@ -1,5 +1,5 @@
 {
-  "hentet_utc": "2026-12-04T20:58:36+00:00",
+  "hentet_utc": "2026-12-04T22:20:21+00:00",
   "rækker": [
     {
       "id": "metal-ligaen",
@@ -26938,6 +26938,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-rodovre-aalborg-2026-09-13-76485",
+          "dato": "2026-09-13",
+          "kilde": "https://boxplay.app/da/game/dk-rodovre-aalborg-2026-09-13-76485",
+          "kampstart_lokal": "2026-09-13T12:35",
+          "hjemme": "Rødovre",
+          "ude": "Aalborg",
+          "status": "afsluttet",
+          "mål_hjemme": 2,
+          "mål_ude": 5,
+          "periodekode": null
+        },
+        {
           "id": "dk-herlev-herning-2026-09-13-76490",
           "dato": "2026-09-13",
           "kilde": "https://boxplay.app/da/game/dk-herlev-herning-2026-09-13-76490",
@@ -26959,18 +26971,6 @@
           "status": "afsluttet",
           "mål_hjemme": 6,
           "mål_ude": 4,
-          "periodekode": null
-        },
-        {
-          "id": "dk-rodovre-aalborg-2026-09-13-76485",
-          "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-rodovre-aalborg-2026-09-13-76485",
-          "kampstart_lokal": "2026-09-13T12:35",
-          "hjemme": "Rødovre",
-          "ude": "Aalborg",
-          "status": "afsluttet",
-          "mål_hjemme": 2,
-          "mål_ude": 5,
           "periodekode": null
         },
         {
@@ -27406,18 +27406,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-odense-herlev-2026-10-11-76458",
-          "dato": "2026-10-11",
-          "kilde": "https://boxplay.app/da/game/dk-odense-herlev-2026-10-11-76458",
-          "kampstart_lokal": "2026-10-11T13:30",
-          "hjemme": "Odense",
-          "ude": "Herlev",
-          "status": "afsluttet",
-          "mål_hjemme": 4,
-          "mål_ude": 2,
-          "periodekode": null
-        },
-        {
           "id": "dk-herning-gladsaxe-2026-10-11-76457",
           "dato": "2026-10-11",
           "kilde": "https://boxplay.app/da/game/dk-herning-gladsaxe-2026-10-11-76457",
@@ -27426,6 +27414,18 @@
           "ude": "Gladsaxe",
           "status": "afsluttet",
           "mål_hjemme": 12,
+          "mål_ude": 2,
+          "periodekode": null
+        },
+        {
+          "id": "dk-odense-herlev-2026-10-11-76458",
+          "dato": "2026-10-11",
+          "kilde": "https://boxplay.app/da/game/dk-odense-herlev-2026-10-11-76458",
+          "kampstart_lokal": "2026-10-11T13:30",
+          "hjemme": "Odense",
+          "ude": "Herlev",
+          "status": "afsluttet",
+          "mål_hjemme": 4,
           "mål_ude": 2,
           "periodekode": null
         },
@@ -27574,18 +27574,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-rodovre-2026-10-25-76439",
-          "dato": "2026-10-25",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-rodovre-2026-10-25-76439",
-          "kampstart_lokal": "2026-10-25T12:30",
-          "hjemme": "Esbjerg",
-          "ude": "Rødovre",
-          "status": "afsluttet",
-          "mål_hjemme": 2,
-          "mål_ude": 5,
-          "periodekode": null
-        },
-        {
           "id": "dk-aalborg-gentofte-2026-10-25-76441",
           "dato": "2026-10-25",
           "kilde": "https://boxplay.app/da/game/dk-aalborg-gentofte-2026-10-25-76441",
@@ -27598,15 +27586,15 @@
           "periodekode": null
         },
         {
-          "id": "dk-frederikshavn-rungsted-2026-10-25-76442",
+          "id": "dk-esbjerg-rodovre-2026-10-25-76439",
           "dato": "2026-10-25",
-          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-rungsted-2026-10-25-76442",
-          "kampstart_lokal": "2026-10-25T13:30",
-          "hjemme": "Frederikshavn",
-          "ude": "Rungsted",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-rodovre-2026-10-25-76439",
+          "kampstart_lokal": "2026-10-25T12:30",
+          "hjemme": "Esbjerg",
+          "ude": "Rødovre",
           "status": "afsluttet",
           "mål_hjemme": 2,
-          "mål_ude": 3,
+          "mål_ude": 5,
           "periodekode": null
         },
         {
@@ -27619,6 +27607,18 @@
           "status": "afsluttet",
           "mål_hjemme": 9,
           "mål_ude": 2,
+          "periodekode": null
+        },
+        {
+          "id": "dk-frederikshavn-rungsted-2026-10-25-76442",
+          "dato": "2026-10-25",
+          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-rungsted-2026-10-25-76442",
+          "kampstart_lokal": "2026-10-25T13:30",
+          "hjemme": "Frederikshavn",
+          "ude": "Rungsted",
+          "status": "afsluttet",
+          "mål_hjemme": 2,
+          "mål_ude": 3,
           "periodekode": null
         },
         {
@@ -28117,13 +28117,13 @@
           "id": "dk-gladsaxe-rungsted-2026-12-04-76378",
           "dato": "2026-12-04",
           "kilde": "https://boxplay.app/da/game/dk-gladsaxe-rungsted-2026-12-04-76378",
-          "kampstart_lokal": "2026-12-04T20:00",
+          "kampstart_lokal": null,
           "hjemme": "Gladsaxe",
           "ude": "Rungsted",
-          "status": "afsluttet",
-          "mål_hjemme": 0,
-          "mål_ude": 0,
-          "periodekode": null
+          "status": "live",
+          "mål_hjemme": 3,
+          "mål_ude": 2,
+          "periodekode": "4. Period • 65:00"
         },
         {
           "id": "dk-vojens-rodovre-2026-12-05-tbd",
@@ -29215,20 +29215,20 @@
             },
             {
               "placering": 8,
+              "hold": "Rungsted",
+              "kampe": 21,
+              "sejre": 6,
+              "nederlag": 12,
+              "målforskel": -26,
+              "point": 22
+            },
+            {
+              "placering": 9,
               "hold": "Esbjerg",
               "kampe": 18,
               "sejre": 7,
               "nederlag": 11,
               "målforskel": -18,
-              "point": 21
-            },
-            {
-              "placering": 9,
-              "hold": "Rungsted",
-              "kampe": 20,
-              "sejre": 6,
-              "nederlag": 12,
-              "målforskel": -25,
               "point": 21
             },
             {
@@ -29243,11 +29243,11 @@
             {
               "placering": 11,
               "hold": "Gladsaxe",
-              "kampe": 17,
+              "kampe": 18,
               "sejre": 2,
               "nederlag": 14,
-              "målforskel": -103,
-              "point": 8
+              "målforskel": -102,
+              "point": 10
             },
             {
               "placering": 12,
