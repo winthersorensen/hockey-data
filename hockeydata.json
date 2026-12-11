@@ -1,5 +1,5 @@
 {
-  "hentet_utc": "2026-12-11T07:34:44+00:00",
+  "hentet_utc": "2026-12-11T23:42:27+00:00",
   "rækker": [
     {
       "id": "metal-ligaen",
@@ -9,8 +9,8 @@
       "kilde": "https://metalligaen.dk/",
       "kampkilde": "https://s3.dualstack.eu-west-1.amazonaws.com/den.hokejovyzapis.cz/league-matches/2026/1.json",
       "stillingskilde": "https://s3.dualstack.eu-west-1.amazonaws.com/den.hokejovyzapis.cz/table/2026/1.json",
-      "kampkilde_opdateret_utc": "2026-12-11T00:00:19+00:00",
-      "stillingskilde_opdateret_utc": "2026-12-09T07:47:03+00:00",
+      "kampkilde_opdateret_utc": "2026-12-11T21:05:08+00:00",
+      "stillingskilde_opdateret_utc": "2026-12-11T21:05:03+00:00",
       "kampe": [
         {
           "id": "528",
@@ -1374,10 +1374,10 @@
           "kampstart_lokal": "2026-12-11T19:00",
           "hjemme": "Sønderjyske Ishockey",
           "ude": "Odense Bulldogs",
-          "status": "planlagt",
-          "kildestatus": "BEFORE_MATCH",
-          "mål_hjemme": null,
-          "mål_ude": null,
+          "status": "afsluttet",
+          "kildestatus": "AFTER_MATCH",
+          "mål_hjemme": 6,
+          "mål_ude": 1,
           "periodekode": null
         },
         {
@@ -1386,10 +1386,10 @@
           "kampstart_lokal": "2026-12-11T19:00",
           "hjemme": "Esbjerg Energy",
           "ude": "Frederikshavn White Hawks",
-          "status": "planlagt",
-          "kildestatus": "BEFORE_MATCH",
-          "mål_hjemme": null,
-          "mål_ude": null,
+          "status": "afsluttet",
+          "kildestatus": "AFTER_MATCH",
+          "mål_hjemme": 4,
+          "mål_ude": 1,
           "periodekode": null
         },
         {
@@ -1398,10 +1398,10 @@
           "kampstart_lokal": "2026-12-11T19:30",
           "hjemme": "Herning Blue Fox",
           "ude": "Rødovre Mighty Bulls",
-          "status": "planlagt",
-          "kildestatus": "BEFORE_MATCH",
-          "mål_hjemme": null,
-          "mål_ude": null,
+          "status": "afsluttet",
+          "kildestatus": "AFTER_MATCH",
+          "mål_hjemme": 7,
+          "mål_ude": 0,
           "periodekode": null
         },
         {
@@ -1410,10 +1410,10 @@
           "kampstart_lokal": "2026-12-11T19:30",
           "hjemme": "Rungsted Seier Capital",
           "ude": "Herlev Eagles",
-          "status": "planlagt",
-          "kildestatus": "BEFORE_MATCH",
-          "mål_hjemme": null,
-          "mål_ude": null,
+          "status": "afsluttet",
+          "kildestatus": "AFTER_MATCH",
+          "mål_hjemme": 2,
+          "mål_ude": 3,
           "periodekode": null
         },
         {
@@ -2612,53 +2612,61 @@
             {
               "placering": 1,
               "hold": "Herning Blue Fox",
-              "kampe": 25,
-              "mål_for": 110,
+              "kampe": 26,
+              "mål_for": 117,
               "mål_imod": 40,
-              "point": 66
+              "point": 69
             },
             {
               "placering": 2,
-              "hold": "Frederikshavn White Hawks",
-              "kampe": 24,
-              "mål_for": 76,
-              "mål_imod": 70,
-              "point": 46
+              "hold": "Esbjerg Energy",
+              "kampe": 28,
+              "mål_for": 84,
+              "mål_imod": 85,
+              "point": 48
             },
             {
               "placering": 3,
-              "hold": "Esbjerg Energy",
-              "kampe": 27,
-              "mål_for": 80,
-              "mål_imod": 84,
-              "point": 45
+              "hold": "Frederikshavn White Hawks",
+              "kampe": 25,
+              "mål_for": 77,
+              "mål_imod": 74,
+              "point": 46
             },
             {
               "placering": 4,
               "hold": "Sønderjyske Ishockey",
-              "kampe": 25,
-              "mål_for": 69,
-              "mål_imod": 78,
-              "point": 38
+              "kampe": 26,
+              "mål_for": 75,
+              "mål_imod": 79,
+              "point": 41
             },
             {
               "placering": 5,
               "hold": "Rungsted Seier Capital",
-              "kampe": 26,
-              "mål_for": 72,
-              "mål_imod": 81,
+              "kampe": 27,
+              "mål_for": 74,
+              "mål_imod": 84,
               "point": 33
             },
             {
               "placering": 6,
               "hold": "Odense Bulldogs",
-              "kampe": 25,
-              "mål_for": 71,
-              "mål_imod": 71,
+              "kampe": 26,
+              "mål_for": 72,
+              "mål_imod": 77,
               "point": 33
             },
             {
               "placering": 7,
+              "hold": "Herlev Eagles",
+              "kampe": 26,
+              "mål_for": 67,
+              "mål_imod": 77,
+              "point": 32
+            },
+            {
+              "placering": 8,
               "hold": "Aalborg Pirates",
               "kampe": 25,
               "mål_for": 62,
@@ -2666,19 +2674,11 @@
               "point": 30
             },
             {
-              "placering": 8,
-              "hold": "Herlev Eagles",
-              "kampe": 25,
-              "mål_for": 64,
-              "mål_imod": 75,
-              "point": 29
-            },
-            {
               "placering": 9,
               "hold": "Rødovre Mighty Bulls",
-              "kampe": 24,
+              "kampe": 25,
               "mål_for": 53,
-              "mål_imod": 91,
+              "mål_imod": 98,
               "point": 19
             }
           ]
@@ -4278,24 +4278,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-hvid-vojens-hvid-2026-09-12-tbd",
-          "dato": "2026-09-12",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-vojens-hvid-2026-09-12-tbd",
-          "kampstart_lokal": "2026-09-12T13:00",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Vojens Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-arhus-hvid-aalborg-rod-2026-09-12-tbd",
           "dato": "2026-09-12",
           "kilde": "https://boxplay.app/da/game/dk-arhus-hvid-aalborg-rod-2026-09-12-tbd",
           "kampstart_lokal": "2026-09-12T13:00",
           "hjemme": "Århus Hvid",
           "ude": "Aalborg Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-esbjerg-hvid-vojens-hvid-2026-09-12-tbd",
+          "dato": "2026-09-12",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-vojens-hvid-2026-09-12-tbd",
+          "kampstart_lokal": "2026-09-12T13:00",
+          "hjemme": "Esbjerg Hvid",
+          "ude": "Vojens Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -4446,24 +4446,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-frederikshavn-hvid-aalborg-rod-2026-09-12-tbd",
-          "dato": "2026-09-12",
-          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-aalborg-rod-2026-09-12-tbd",
-          "kampstart_lokal": "2026-09-12T14:10",
-          "hjemme": "Frederikshavn hvid",
-          "ude": "Aalborg Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-arhus-hvid-aalborg-bla-2026-09-12-tbd",
           "dato": "2026-09-12",
           "kilde": "https://boxplay.app/da/game/dk-arhus-hvid-aalborg-bla-2026-09-12-tbd",
           "kampstart_lokal": "2026-09-12T14:10",
           "hjemme": "Århus Hvid",
           "ude": "Aalborg Blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-frederikshavn-hvid-aalborg-rod-2026-09-12-tbd",
+          "dato": "2026-09-12",
+          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-aalborg-rod-2026-09-12-tbd",
+          "kampstart_lokal": "2026-09-12T14:10",
+          "hjemme": "Frederikshavn hvid",
+          "ude": "Aalborg Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -5118,18 +5118,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-aalborg-hvid-frederikshavn-rod-2026-10-10-tbd",
-          "dato": "2026-10-10",
-          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-frederikshavn-rod-2026-10-10-tbd",
-          "kampstart_lokal": "2026-10-10T00:00",
-          "hjemme": "Aalborg Hvid",
-          "ude": "Frederikshavn rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-aalborg-hvid-herning-bla-2026-10-10-tbd",
           "dato": "2026-10-10",
           "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-herning-bla-2026-10-10-tbd",
@@ -5154,18 +5142,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-aalborg-hvid-frederikshavn-hvid-2026-10-10-tbd",
-          "dato": "2026-10-10",
-          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-frederikshavn-hvid-2026-10-10-tbd",
-          "kampstart_lokal": "2026-10-10T00:00",
-          "hjemme": "Aalborg Hvid",
-          "ude": "Frederikshavn hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-aalborg-hvid-aalborg-rod-2026-10-10-tbd",
           "dato": "2026-10-10",
           "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-aalborg-rod-2026-10-10-tbd",
@@ -5178,24 +5154,36 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-hvid-odense-hvid-2026-10-10-tbd",
+          "id": "dk-aalborg-hvid-frederikshavn-hvid-2026-10-10-tbd",
           "dato": "2026-10-10",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-hvid-2026-10-10-tbd",
-          "kampstart_lokal": "2026-10-10T13:00",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Odense Hvid",
+          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-frederikshavn-hvid-2026-10-10-tbd",
+          "kampstart_lokal": "2026-10-10T00:00",
+          "hjemme": "Aalborg Hvid",
+          "ude": "Frederikshavn hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-hvid-odense-rod-2026-10-10-tbd",
+          "id": "dk-aalborg-hvid-frederikshavn-rod-2026-10-10-tbd",
           "dato": "2026-10-10",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-rod-2026-10-10-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-frederikshavn-rod-2026-10-10-tbd",
+          "kampstart_lokal": "2026-10-10T00:00",
+          "hjemme": "Aalborg Hvid",
+          "ude": "Frederikshavn rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-esbjerg-hvid-odense-hvid-2026-10-10-tbd",
+          "dato": "2026-10-10",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-hvid-2026-10-10-tbd",
           "kampstart_lokal": "2026-10-10T13:00",
           "hjemme": "Esbjerg Hvid",
-          "ude": "Odense Rød",
+          "ude": "Odense Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -5244,6 +5232,18 @@
           "kampstart_lokal": "2026-10-10T13:00",
           "hjemme": "Esbjerg Hvid",
           "ude": "Odense blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-esbjerg-hvid-odense-rod-2026-10-10-tbd",
+          "dato": "2026-10-10",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-rod-2026-10-10-tbd",
+          "kampstart_lokal": "2026-10-10T13:00",
+          "hjemme": "Esbjerg Hvid",
+          "ude": "Odense Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -5310,24 +5310,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-herning-rod-2026-10-17-tbd",
-          "dato": "2026-10-17",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-rod-2026-10-17-tbd",
-          "kampstart_lokal": "2026-10-17T12:00",
-          "hjemme": "Herning Hvid",
-          "ude": "Herning Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-herning-hvid-esbjerg-rod-2026-10-17-tbd",
           "dato": "2026-10-17",
           "kilde": "https://boxplay.app/da/game/dk-herning-hvid-esbjerg-rod-2026-10-17-tbd",
           "kampstart_lokal": "2026-10-17T12:00",
           "hjemme": "Herning Hvid",
           "ude": "Esbjerg Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herning-hvid-herning-rod-2026-10-17-tbd",
+          "dato": "2026-10-17",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-rod-2026-10-17-tbd",
+          "kampstart_lokal": "2026-10-17T12:00",
+          "hjemme": "Herning Hvid",
+          "ude": "Herning Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -5358,24 +5358,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-aalborg-hvid-arhus-rod-2026-10-18-tbd",
-          "dato": "2026-10-18",
-          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-arhus-rod-2026-10-18-tbd",
-          "kampstart_lokal": "2026-10-18T00:00",
-          "hjemme": "Aalborg Hvid",
-          "ude": "Århus Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-aalborg-hvid-odense-bla-2026-10-18-tbd",
           "dato": "2026-10-18",
           "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-odense-bla-2026-10-18-tbd",
           "kampstart_lokal": "2026-10-18T00:00",
           "hjemme": "Aalborg Hvid",
           "ude": "Odense blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-aalborg-hvid-arhus-rod-2026-10-18-tbd",
+          "dato": "2026-10-18",
+          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-arhus-rod-2026-10-18-tbd",
+          "kampstart_lokal": "2026-10-18T00:00",
+          "hjemme": "Aalborg Hvid",
+          "ude": "Århus Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -5466,30 +5466,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-hvid-herning-rod-2026-10-25-tbd",
-          "dato": "2026-10-25",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-herning-rod-2026-10-25-tbd",
-          "kampstart_lokal": "2026-10-25T09:30",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Herning Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-esbjerg-hvid-esbjerg-rod-2026-10-25-tbd",
-          "dato": "2026-10-25",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-esbjerg-rod-2026-10-25-tbd",
-          "kampstart_lokal": "2026-10-25T09:30",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Esbjerg Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-esbjerg-hvid-herning-bla-2026-10-25-tbd",
           "dato": "2026-10-25",
           "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-herning-bla-2026-10-25-tbd",
@@ -5508,6 +5484,30 @@
           "kampstart_lokal": "2026-10-25T09:30",
           "hjemme": "Esbjerg Hvid",
           "ude": "Odense blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-esbjerg-hvid-esbjerg-rod-2026-10-25-tbd",
+          "dato": "2026-10-25",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-esbjerg-rod-2026-10-25-tbd",
+          "kampstart_lokal": "2026-10-25T09:30",
+          "hjemme": "Esbjerg Hvid",
+          "ude": "Esbjerg Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-esbjerg-hvid-herning-rod-2026-10-25-tbd",
+          "dato": "2026-10-25",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-herning-rod-2026-10-25-tbd",
+          "kampstart_lokal": "2026-10-25T09:30",
+          "hjemme": "Esbjerg Hvid",
+          "ude": "Herning Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -5562,24 +5562,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-aalborg-hvid-silkeborg-2026-10-31-tbd",
-          "dato": "2026-10-31",
-          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-silkeborg-2026-10-31-tbd",
-          "kampstart_lokal": "2026-10-31T00:00",
-          "hjemme": "Aalborg Hvid",
-          "ude": "Silkeborg",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-aalborg-hvid-frederikshavn-rod-2026-10-31-tbd",
           "dato": "2026-10-31",
           "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-frederikshavn-rod-2026-10-31-tbd",
           "kampstart_lokal": "2026-10-31T00:00",
           "hjemme": "Aalborg Hvid",
           "ude": "Frederikshavn rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-aalborg-hvid-silkeborg-2026-10-31-tbd",
+          "dato": "2026-10-31",
+          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-silkeborg-2026-10-31-tbd",
+          "kampstart_lokal": "2026-10-31T00:00",
+          "hjemme": "Aalborg Hvid",
+          "ude": "Silkeborg",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -5604,6 +5604,18 @@
           "kampstart_lokal": "2026-11-07T13:00",
           "hjemme": "Frederikshavn hvid",
           "ude": "Frederikshavn rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-frederikshavn-hvid-aalborg-rod-2026-11-07-tbd",
+          "dato": "2026-11-07",
+          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-aalborg-rod-2026-11-07-tbd",
+          "kampstart_lokal": "2026-11-07T13:00",
+          "hjemme": "Frederikshavn hvid",
+          "ude": "Aalborg Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -5658,24 +5670,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-frederikshavn-hvid-aalborg-rod-2026-11-07-tbd",
-          "dato": "2026-11-07",
-          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-aalborg-rod-2026-11-07-tbd",
-          "kampstart_lokal": "2026-11-07T13:00",
-          "hjemme": "Frederikshavn hvid",
-          "ude": "Aalborg Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-frederikshavn-hvid-herning-bla-2026-11-07-tbd",
           "dato": "2026-11-07",
           "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-herning-bla-2026-11-07-tbd",
           "kampstart_lokal": "2026-11-07T13:00",
           "hjemme": "Frederikshavn hvid",
           "ude": "Herning Blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-odense-hvid-vojens-hvid-2026-11-14-tbd",
+          "dato": "2026-11-14",
+          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-vojens-hvid-2026-11-14-tbd",
+          "kampstart_lokal": "2026-11-14T12:45",
+          "hjemme": "Odense Hvid",
+          "ude": "Vojens Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -5742,18 +5754,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-odense-hvid-vojens-hvid-2026-11-14-tbd",
-          "dato": "2026-11-14",
-          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-vojens-hvid-2026-11-14-tbd",
-          "kampstart_lokal": "2026-11-14T12:45",
-          "hjemme": "Odense Hvid",
-          "ude": "Vojens Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-odense-hvid-odense-rod-2026-11-14-tbd",
           "dato": "2026-11-14",
           "kilde": "https://boxplay.app/da/game/dk-odense-hvid-odense-rod-2026-11-14-tbd",
@@ -5802,18 +5802,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-frederikshavn-hvid-arhus-hvid-2026-11-29-tbd",
-          "dato": "2026-11-29",
-          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-arhus-hvid-2026-11-29-tbd",
-          "kampstart_lokal": "2026-11-29T13:00",
-          "hjemme": "Frederikshavn hvid",
-          "ude": "Århus Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-frederikshavn-hvid-herning-bla-2026-11-29-tbd",
           "dato": "2026-11-29",
           "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-herning-bla-2026-11-29-tbd",
@@ -5838,12 +5826,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-odense-hvid-esbjerg-hvid-2026-12-05-tbd",
-          "dato": "2026-12-05",
-          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-esbjerg-hvid-2026-12-05-tbd",
-          "kampstart_lokal": "2026-12-05T00:00",
-          "hjemme": "Odense Hvid",
-          "ude": "Esbjerg Hvid",
+          "id": "dk-frederikshavn-hvid-arhus-hvid-2026-11-29-tbd",
+          "dato": "2026-11-29",
+          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-arhus-hvid-2026-11-29-tbd",
+          "kampstart_lokal": "2026-11-29T13:00",
+          "hjemme": "Frederikshavn hvid",
+          "ude": "Århus Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -5856,6 +5844,18 @@
           "kampstart_lokal": "2026-12-05T00:00",
           "hjemme": "Odense Hvid",
           "ude": "Odense Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-odense-hvid-esbjerg-hvid-2026-12-05-tbd",
+          "dato": "2026-12-05",
+          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-esbjerg-hvid-2026-12-05-tbd",
+          "kampstart_lokal": "2026-12-05T00:00",
+          "hjemme": "Odense Hvid",
+          "ude": "Esbjerg Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -5958,18 +5958,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-vojens-rod-2026-12-05-tbd",
-          "dato": "2026-12-05",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-vojens-rod-2026-12-05-tbd",
-          "kampstart_lokal": "2026-12-05T13:15",
-          "hjemme": "Herning Hvid",
-          "ude": "Vojens Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-herning-hvid-frederikshavn-rod-2026-12-05-tbd",
           "dato": "2026-12-05",
           "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-rod-2026-12-05-tbd",
@@ -5988,6 +5976,18 @@
           "kampstart_lokal": "2026-12-05T13:15",
           "hjemme": "Herning Hvid",
           "ude": "Herning Blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herning-hvid-vojens-rod-2026-12-05-tbd",
+          "dato": "2026-12-05",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-vojens-rod-2026-12-05-tbd",
+          "kampstart_lokal": "2026-12-05T13:15",
+          "hjemme": "Herning Hvid",
+          "ude": "Vojens Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -6078,24 +6078,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-hvid-herning-hvid-2026-12-20-tbd",
-          "dato": "2026-12-20",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-herning-hvid-2026-12-20-tbd",
-          "kampstart_lokal": "2026-12-20T09:30",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Herning Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-esbjerg-hvid-odense-bla-2026-12-20-tbd",
           "dato": "2026-12-20",
           "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-bla-2026-12-20-tbd",
           "kampstart_lokal": "2026-12-20T09:30",
           "hjemme": "Esbjerg Hvid",
           "ude": "Odense blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-esbjerg-hvid-herning-hvid-2026-12-20-tbd",
+          "dato": "2026-12-20",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-herning-hvid-2026-12-20-tbd",
+          "kampstart_lokal": "2026-12-20T09:30",
+          "hjemme": "Esbjerg Hvid",
+          "ude": "Herning Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -6198,24 +6198,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-vojens-hvid-aalborg-rod-2026-12-20-tbd",
-          "dato": "2026-12-20",
-          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-aalborg-rod-2026-12-20-tbd",
-          "kampstart_lokal": "2026-12-20T12:00",
-          "hjemme": "Vojens Hvid",
-          "ude": "Aalborg Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-vojens-hvid-aalborg-bla-2026-12-20-tbd",
           "dato": "2026-12-20",
           "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-aalborg-bla-2026-12-20-tbd",
           "kampstart_lokal": "2026-12-20T12:00",
           "hjemme": "Vojens Hvid",
           "ude": "Aalborg Blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-vojens-hvid-aalborg-rod-2026-12-20-tbd",
+          "dato": "2026-12-20",
+          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-aalborg-rod-2026-12-20-tbd",
+          "kampstart_lokal": "2026-12-20T12:00",
+          "hjemme": "Vojens Hvid",
+          "ude": "Aalborg Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -6270,6 +6270,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-odense-hvid-esbjerg-hvid-2027-01-09-tbd",
+          "dato": "2027-01-09",
+          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-esbjerg-hvid-2027-01-09-tbd",
+          "kampstart_lokal": "2027-01-09T00:00",
+          "hjemme": "Odense Hvid",
+          "ude": "Esbjerg Hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-odense-hvid-aalborg-rod-2027-01-09-tbd",
           "dato": "2027-01-09",
           "kilde": "https://boxplay.app/da/game/dk-odense-hvid-aalborg-rod-2027-01-09-tbd",
@@ -6294,18 +6306,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-odense-hvid-esbjerg-hvid-2027-01-09-tbd",
-          "dato": "2027-01-09",
-          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-esbjerg-hvid-2027-01-09-tbd",
-          "kampstart_lokal": "2027-01-09T00:00",
-          "hjemme": "Odense Hvid",
-          "ude": "Esbjerg Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-odense-hvid-aalborg-bla-2027-01-09-tbd",
           "dato": "2027-01-09",
           "kilde": "https://boxplay.app/da/game/dk-odense-hvid-aalborg-bla-2027-01-09-tbd",
@@ -6324,6 +6324,18 @@
           "kampstart_lokal": "2027-01-09T00:00",
           "hjemme": "Odense Hvid",
           "ude": "Esbjerg Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herning-hvid-arhus-rod-2027-01-10-tbd",
+          "dato": "2027-01-10",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-arhus-rod-2027-01-10-tbd",
+          "kampstart_lokal": "2027-01-10T12:30",
+          "hjemme": "Herning Hvid",
+          "ude": "Århus Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -6366,12 +6378,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-arhus-rod-2027-01-10-tbd",
+          "id": "dk-herning-hvid-frederikshavn-rod-2027-01-10-tbd",
           "dato": "2027-01-10",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-arhus-rod-2027-01-10-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-rod-2027-01-10-tbd",
           "kampstart_lokal": "2027-01-10T12:30",
           "hjemme": "Herning Hvid",
-          "ude": "Århus Rød",
+          "ude": "Frederikshavn rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -6384,18 +6396,6 @@
           "kampstart_lokal": "2027-01-10T12:30",
           "hjemme": "Herning Hvid",
           "ude": "Frederikshavn hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-herning-hvid-frederikshavn-rod-2027-01-10-tbd",
-          "dato": "2027-01-10",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-rod-2027-01-10-tbd",
-          "kampstart_lokal": "2027-01-10T12:30",
-          "hjemme": "Herning Hvid",
-          "ude": "Frederikshavn rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -7724,42 +7724,6 @@
       "kilde": "https://boxplay.app/da/competition/dk-u12-vest-2335",
       "kampe": [
         {
-          "id": "dk-esbjerg-hvid-odense-hvid-2026-09-13-tbd",
-          "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-hvid-2026-09-13-tbd",
-          "kampstart_lokal": "2026-09-13T09:30",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Odense Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-esbjerg-hvid-vojens-hvid-2026-09-13-tbd",
-          "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-vojens-hvid-2026-09-13-tbd",
-          "kampstart_lokal": "2026-09-13T09:30",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Vojens Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-esbjerg-hvid-vojens-rod-2026-09-13-tbd",
-          "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-vojens-rod-2026-09-13-tbd",
-          "kampstart_lokal": "2026-09-13T09:30",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Vojens Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-esbjerg-rod-odense-bla-2026-09-13-tbd",
           "dato": "2026-09-13",
           "kilde": "https://boxplay.app/da/game/dk-esbjerg-rod-odense-bla-2026-09-13-tbd",
@@ -7772,12 +7736,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-rod-odense-rod-2026-09-13-tbd",
+          "id": "dk-esbjerg-hvid-vojens-rod-2026-09-13-tbd",
           "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-rod-odense-rod-2026-09-13-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-vojens-rod-2026-09-13-tbd",
           "kampstart_lokal": "2026-09-13T09:30",
-          "hjemme": "Esbjerg Rød",
-          "ude": "Odense Rød",
+          "hjemme": "Esbjerg Hvid",
+          "ude": "Vojens Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -7808,11 +7772,23 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-bla-odense-hvid-2026-09-13-tbd",
+          "id": "dk-esbjerg-hvid-vojens-hvid-2026-09-13-tbd",
           "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-bla-odense-hvid-2026-09-13-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-vojens-hvid-2026-09-13-tbd",
           "kampstart_lokal": "2026-09-13T09:30",
-          "hjemme": "Esbjerg blå",
+          "hjemme": "Esbjerg Hvid",
+          "ude": "Vojens Hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-esbjerg-hvid-odense-hvid-2026-09-13-tbd",
+          "dato": "2026-09-13",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-hvid-2026-09-13-tbd",
+          "kampstart_lokal": "2026-09-13T09:30",
+          "hjemme": "Esbjerg Hvid",
           "ude": "Odense Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
@@ -7856,6 +7832,30 @@
           "periodekode": null
         },
         {
+          "id": "dk-esbjerg-rod-odense-rod-2026-09-13-tbd",
+          "dato": "2026-09-13",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-rod-odense-rod-2026-09-13-tbd",
+          "kampstart_lokal": "2026-09-13T09:30",
+          "hjemme": "Esbjerg Rød",
+          "ude": "Odense Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-esbjerg-bla-odense-hvid-2026-09-13-tbd",
+          "dato": "2026-09-13",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-bla-odense-hvid-2026-09-13-tbd",
+          "kampstart_lokal": "2026-09-13T09:30",
+          "hjemme": "Esbjerg blå",
+          "ude": "Odense Hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-esbjerg-bla-odense-rod-2026-09-13-tbd",
           "dato": "2026-09-13",
           "kilde": "https://boxplay.app/da/game/dk-esbjerg-bla-odense-rod-2026-09-13-tbd",
@@ -7868,24 +7868,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-rod-vojens-rod-2026-09-13-tbd",
-          "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-rod-vojens-rod-2026-09-13-tbd",
-          "kampstart_lokal": "2026-09-13T09:30",
-          "hjemme": "Esbjerg Rød",
-          "ude": "Vojens Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-esbjerg-rod-odense-hvid-2026-09-13-tbd",
           "dato": "2026-09-13",
           "kilde": "https://boxplay.app/da/game/dk-esbjerg-rod-odense-hvid-2026-09-13-tbd",
           "kampstart_lokal": "2026-09-13T09:30",
           "hjemme": "Esbjerg Rød",
           "ude": "Odense Hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-esbjerg-rod-vojens-rod-2026-09-13-tbd",
+          "dato": "2026-09-13",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-rod-vojens-rod-2026-09-13-tbd",
+          "kampstart_lokal": "2026-09-13T09:30",
+          "hjemme": "Esbjerg Rød",
+          "ude": "Vojens Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -7964,11 +7964,11 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-arhus-hvid-2026-09-13-tbd",
+          "id": "dk-herning-bla-arhus-hvid-2026-09-13-tbd",
           "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-arhus-hvid-2026-09-13-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-herning-bla-arhus-hvid-2026-09-13-tbd",
           "kampstart_lokal": "2026-09-13T13:15",
-          "hjemme": "Herning Hvid",
+          "hjemme": "Herning Blå",
           "ude": "Århus Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
@@ -7976,11 +7976,11 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-bla-arhus-hvid-2026-09-13-tbd",
+          "id": "dk-herning-hvid-arhus-hvid-2026-09-13-tbd",
           "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-herning-bla-arhus-hvid-2026-09-13-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-arhus-hvid-2026-09-13-tbd",
           "kampstart_lokal": "2026-09-13T13:15",
-          "hjemme": "Herning Blå",
+          "hjemme": "Herning Hvid",
           "ude": "Århus Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
@@ -8024,6 +8024,42 @@
           "periodekode": null
         },
         {
+          "id": "dk-odense-hvid-herning-hvid-2026-09-26-tbd",
+          "dato": "2026-09-26",
+          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-herning-hvid-2026-09-26-tbd",
+          "kampstart_lokal": "2026-09-26T12:00",
+          "hjemme": "Odense Hvid",
+          "ude": "Herning Hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-odense-rod-herning-hvid-2026-09-26-tbd",
+          "dato": "2026-09-26",
+          "kilde": "https://boxplay.app/da/game/dk-odense-rod-herning-hvid-2026-09-26-tbd",
+          "kampstart_lokal": "2026-09-26T12:00",
+          "hjemme": "Odense Rød",
+          "ude": "Herning Hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-odense-rod-vojens-hvid-2026-09-26-tbd",
+          "dato": "2026-09-26",
+          "kilde": "https://boxplay.app/da/game/dk-odense-rod-vojens-hvid-2026-09-26-tbd",
+          "kampstart_lokal": "2026-09-26T12:00",
+          "hjemme": "Odense Rød",
+          "ude": "Vojens Hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-odense-rod-vojens-rod-2026-09-26-tbd",
           "dato": "2026-09-26",
           "kilde": "https://boxplay.app/da/game/dk-odense-rod-vojens-rod-2026-09-26-tbd",
@@ -8060,6 +8096,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-odense-bla-herning-bla-2026-09-26-tbd",
+          "dato": "2026-09-26",
+          "kilde": "https://boxplay.app/da/game/dk-odense-bla-herning-bla-2026-09-26-tbd",
+          "kampstart_lokal": "2026-09-26T12:00",
+          "hjemme": "Odense blå",
+          "ude": "Herning Blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-odense-bla-herning-rod-2026-09-26-tbd",
           "dato": "2026-09-26",
           "kilde": "https://boxplay.app/da/game/dk-odense-bla-herning-rod-2026-09-26-tbd",
@@ -8078,18 +8126,6 @@
           "kampstart_lokal": "2026-09-26T12:00",
           "hjemme": "Odense blå",
           "ude": "Herning Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-odense-rod-vojens-hvid-2026-09-26-tbd",
-          "dato": "2026-09-26",
-          "kilde": "https://boxplay.app/da/game/dk-odense-rod-vojens-hvid-2026-09-26-tbd",
-          "kampstart_lokal": "2026-09-26T12:00",
-          "hjemme": "Odense Rød",
-          "ude": "Vojens Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -8120,18 +8156,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-odense-hvid-herning-hvid-2026-09-26-tbd",
-          "dato": "2026-09-26",
-          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-herning-hvid-2026-09-26-tbd",
-          "kampstart_lokal": "2026-09-26T12:00",
-          "hjemme": "Odense Hvid",
-          "ude": "Herning Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-odense-bla-vojens-rod-2026-09-26-tbd",
           "dato": "2026-09-26",
           "kilde": "https://boxplay.app/da/game/dk-odense-bla-vojens-rod-2026-09-26-tbd",
@@ -8156,18 +8180,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-odense-bla-herning-bla-2026-09-26-tbd",
-          "dato": "2026-09-26",
-          "kilde": "https://boxplay.app/da/game/dk-odense-bla-herning-bla-2026-09-26-tbd",
-          "kampstart_lokal": "2026-09-26T12:00",
-          "hjemme": "Odense blå",
-          "ude": "Herning Blå",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-odense-hvid-vojens-hvid-2026-09-26-tbd",
           "dato": "2026-09-26",
           "kilde": "https://boxplay.app/da/game/dk-odense-hvid-vojens-hvid-2026-09-26-tbd",
@@ -8180,12 +8192,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-odense-rod-herning-hvid-2026-09-26-tbd",
+          "id": "dk-frederikshavn-hvid-arhus-rod-2026-09-26-tbd",
           "dato": "2026-09-26",
-          "kilde": "https://boxplay.app/da/game/dk-odense-rod-herning-hvid-2026-09-26-tbd",
-          "kampstart_lokal": "2026-09-26T12:00",
-          "hjemme": "Odense Rød",
-          "ude": "Herning Hvid",
+          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-arhus-rod-2026-09-26-tbd",
+          "kampstart_lokal": "2026-09-26T13:00",
+          "hjemme": "Frederikshavn hvid",
+          "ude": "Århus Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -8228,30 +8240,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-frederikshavn-hvid-aalborg-bla-2026-09-26-tbd",
-          "dato": "2026-09-26",
-          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-aalborg-bla-2026-09-26-tbd",
-          "kampstart_lokal": "2026-09-26T13:00",
-          "hjemme": "Frederikshavn hvid",
-          "ude": "Aalborg Blå",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-frederikshavn-hvid-arhus-rod-2026-09-26-tbd",
-          "dato": "2026-09-26",
-          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-arhus-rod-2026-09-26-tbd",
-          "kampstart_lokal": "2026-09-26T13:00",
-          "hjemme": "Frederikshavn hvid",
-          "ude": "Århus Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-frederikshavn-hvid-arhus-hvid-2026-09-26-tbd",
           "dato": "2026-09-26",
           "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-arhus-hvid-2026-09-26-tbd",
@@ -8288,6 +8276,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-frederikshavn-hvid-aalborg-bla-2026-09-26-tbd",
+          "dato": "2026-09-26",
+          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-aalborg-bla-2026-09-26-tbd",
+          "kampstart_lokal": "2026-09-26T13:00",
+          "hjemme": "Frederikshavn hvid",
+          "ude": "Aalborg Blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-frederikshavn-rod-aalborg-hvid-2026-09-26-tbd",
           "dato": "2026-09-26",
           "kilde": "https://boxplay.app/da/game/dk-frederikshavn-rod-aalborg-hvid-2026-09-26-tbd",
@@ -8312,24 +8312,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-aalborg-hvid-aalborg-rod-2026-10-03-tbd",
-          "dato": "2026-10-03",
-          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-aalborg-rod-2026-10-03-tbd",
-          "kampstart_lokal": "2026-10-03T14:30",
-          "hjemme": "Aalborg Hvid",
-          "ude": "Aalborg Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-aalborg-hvid-odense-rod-2026-10-03-tbd",
           "dato": "2026-10-03",
           "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-odense-rod-2026-10-03-tbd",
           "kampstart_lokal": "2026-10-03T14:30",
           "hjemme": "Aalborg Hvid",
           "ude": "Odense Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-aalborg-hvid-aalborg-rod-2026-10-03-tbd",
+          "dato": "2026-10-03",
+          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-aalborg-rod-2026-10-03-tbd",
+          "kampstart_lokal": "2026-10-03T14:30",
+          "hjemme": "Aalborg Hvid",
+          "ude": "Aalborg Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -8372,6 +8372,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-esbjerg-hvid-arhus-rod-2026-10-11-tbd",
+          "dato": "2026-10-11",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-arhus-rod-2026-10-11-tbd",
+          "kampstart_lokal": "2026-10-11T09:30",
+          "hjemme": "Esbjerg Hvid",
+          "ude": "Århus Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-esbjerg-hvid-esbjerg-rod-2026-10-11-tbd",
           "dato": "2026-10-11",
           "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-esbjerg-rod-2026-10-11-tbd",
@@ -8396,12 +8408,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-hvid-arhus-rod-2026-10-11-tbd",
+          "id": "dk-esbjerg-hvid-vojens-hvid-2026-10-11-tbd",
           "dato": "2026-10-11",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-arhus-rod-2026-10-11-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-vojens-hvid-2026-10-11-tbd",
           "kampstart_lokal": "2026-10-11T09:30",
           "hjemme": "Esbjerg Hvid",
-          "ude": "Århus Rød",
+          "ude": "Vojens Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -8426,18 +8438,6 @@
           "kampstart_lokal": "2026-10-11T09:30",
           "hjemme": "Esbjerg Hvid",
           "ude": "Esbjerg blå",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-esbjerg-hvid-vojens-hvid-2026-10-11-tbd",
-          "dato": "2026-10-11",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-vojens-hvid-2026-10-11-tbd",
-          "kampstart_lokal": "2026-10-11T09:30",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Vojens Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -8732,24 +8732,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-frederikshavn-hvid-arhus-rod-2026-11-08-tbd",
-          "dato": "2026-11-08",
-          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-arhus-rod-2026-11-08-tbd",
-          "kampstart_lokal": "2026-11-08T13:00",
-          "hjemme": "Frederikshavn hvid",
-          "ude": "Århus Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-frederikshavn-hvid-arhus-hvid-2026-11-08-tbd",
           "dato": "2026-11-08",
           "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-arhus-hvid-2026-11-08-tbd",
           "kampstart_lokal": "2026-11-08T13:00",
           "hjemme": "Frederikshavn hvid",
           "ude": "Århus Hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-frederikshavn-hvid-arhus-rod-2026-11-08-tbd",
+          "dato": "2026-11-08",
+          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-arhus-rod-2026-11-08-tbd",
+          "kampstart_lokal": "2026-11-08T13:00",
+          "hjemme": "Frederikshavn hvid",
+          "ude": "Århus Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -8912,12 +8912,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-arhus-hvid-2026-11-28-tbd",
+          "id": "dk-herning-hvid-herning-rod-2026-11-28-tbd",
           "dato": "2026-11-28",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-arhus-hvid-2026-11-28-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-rod-2026-11-28-tbd",
           "kampstart_lokal": "2026-11-28T10:45",
           "hjemme": "Herning Hvid",
-          "ude": "Århus Hvid",
+          "ude": "Herning Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -8960,24 +8960,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-herning-rod-2026-11-28-tbd",
-          "dato": "2026-11-28",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-rod-2026-11-28-tbd",
-          "kampstart_lokal": "2026-11-28T10:45",
-          "hjemme": "Herning Hvid",
-          "ude": "Herning Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-herning-hvid-herning-bla-2026-11-28-tbd",
           "dato": "2026-11-28",
           "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-bla-2026-11-28-tbd",
           "kampstart_lokal": "2026-11-28T10:45",
           "hjemme": "Herning Hvid",
           "ude": "Herning Blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herning-hvid-arhus-hvid-2026-11-28-tbd",
+          "dato": "2026-11-28",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-arhus-hvid-2026-11-28-tbd",
+          "kampstart_lokal": "2026-11-28T10:45",
+          "hjemme": "Herning Hvid",
+          "ude": "Århus Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9056,24 +9056,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-frederikshavn-rod-2026-12-12-tbd",
+          "id": "dk-herning-hvid-herning-rod-2026-12-12-tbd",
           "dato": "2026-12-12",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-rod-2026-12-12-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-rod-2026-12-12-tbd",
           "kampstart_lokal": "2026-12-12T12:45",
           "hjemme": "Herning Hvid",
-          "ude": "Frederikshavn rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-herning-hvid-vojens-rod-2026-12-12-tbd",
-          "dato": "2026-12-12",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-vojens-rod-2026-12-12-tbd",
-          "kampstart_lokal": "2026-12-12T12:45",
-          "hjemme": "Herning Hvid",
-          "ude": "Vojens Rød",
+          "ude": "Herning Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9092,6 +9080,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-herning-hvid-vojens-rod-2026-12-12-tbd",
+          "dato": "2026-12-12",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-vojens-rod-2026-12-12-tbd",
+          "kampstart_lokal": "2026-12-12T12:45",
+          "hjemme": "Herning Hvid",
+          "ude": "Vojens Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-herning-hvid-herning-bla-2026-12-12-tbd",
           "dato": "2026-12-12",
           "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-bla-2026-12-12-tbd",
@@ -9104,12 +9104,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-herning-rod-2026-12-12-tbd",
+          "id": "dk-herning-hvid-frederikshavn-rod-2026-12-12-tbd",
           "dato": "2026-12-12",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-rod-2026-12-12-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-rod-2026-12-12-tbd",
           "kampstart_lokal": "2026-12-12T12:45",
           "hjemme": "Herning Hvid",
-          "ude": "Herning Rød",
+          "ude": "Frederikshavn rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9200,6 +9200,30 @@
           "periodekode": null
         },
         {
+          "id": "dk-esbjerg-hvid-esbjerg-rod-2026-12-19-tbd",
+          "dato": "2026-12-19",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-esbjerg-rod-2026-12-19-tbd",
+          "kampstart_lokal": "2026-12-19T13:00",
+          "hjemme": "Esbjerg Hvid",
+          "ude": "Esbjerg Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-esbjerg-hvid-odense-hvid-2026-12-19-tbd",
+          "dato": "2026-12-19",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-hvid-2026-12-19-tbd",
+          "kampstart_lokal": "2026-12-19T13:00",
+          "hjemme": "Esbjerg Hvid",
+          "ude": "Odense Hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-esbjerg-hvid-odense-bla-2026-12-19-tbd",
           "dato": "2026-12-19",
           "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-bla-2026-12-19-tbd",
@@ -9212,12 +9236,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-hvid-esbjerg-rod-2026-12-19-tbd",
+          "id": "dk-esbjerg-hvid-odense-rod-2026-12-19-tbd",
           "dato": "2026-12-19",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-esbjerg-rod-2026-12-19-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-rod-2026-12-19-tbd",
           "kampstart_lokal": "2026-12-19T13:00",
           "hjemme": "Esbjerg Hvid",
-          "ude": "Esbjerg Rød",
+          "ude": "Odense Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9248,36 +9272,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-hvid-odense-rod-2026-12-19-tbd",
+          "id": "dk-vojens-hvid-herning-rod-2026-12-19-tbd",
           "dato": "2026-12-19",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-rod-2026-12-19-tbd",
-          "kampstart_lokal": "2026-12-19T13:00",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Odense Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-esbjerg-hvid-odense-hvid-2026-12-19-tbd",
-          "dato": "2026-12-19",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-odense-hvid-2026-12-19-tbd",
-          "kampstart_lokal": "2026-12-19T13:00",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Odense Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-vojens-hvid-vojens-rod-2026-12-19-tbd",
-          "dato": "2026-12-19",
-          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-vojens-rod-2026-12-19-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-herning-rod-2026-12-19-tbd",
           "kampstart_lokal": "2026-12-19T14:00",
           "hjemme": "Vojens Hvid",
-          "ude": "Vojens Rød",
+          "ude": "Herning Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-vojens-hvid-arhus-hvid-2026-12-19-tbd",
+          "dato": "2026-12-19",
+          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-arhus-hvid-2026-12-19-tbd",
+          "kampstart_lokal": "2026-12-19T14:00",
+          "hjemme": "Vojens Hvid",
+          "ude": "Århus Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9290,6 +9302,18 @@
           "kampstart_lokal": "2026-12-19T14:00",
           "hjemme": "Vojens Hvid",
           "ude": "Herning Blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-vojens-hvid-vojens-rod-2026-12-19-tbd",
+          "dato": "2026-12-19",
+          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-vojens-rod-2026-12-19-tbd",
+          "kampstart_lokal": "2026-12-19T14:00",
+          "hjemme": "Vojens Hvid",
+          "ude": "Vojens Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9314,30 +9338,6 @@
           "kampstart_lokal": "2026-12-19T14:00",
           "hjemme": "Vojens Hvid",
           "ude": "Århus Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-vojens-hvid-herning-rod-2026-12-19-tbd",
-          "dato": "2026-12-19",
-          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-herning-rod-2026-12-19-tbd",
-          "kampstart_lokal": "2026-12-19T14:00",
-          "hjemme": "Vojens Hvid",
-          "ude": "Herning Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-vojens-hvid-arhus-hvid-2026-12-19-tbd",
-          "dato": "2026-12-19",
-          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-arhus-hvid-2026-12-19-tbd",
-          "kampstart_lokal": "2026-12-19T14:00",
-          "hjemme": "Vojens Hvid",
-          "ude": "Århus Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9620,6 +9620,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-odense-hvid-odense-bla-2027-01-23-tbd",
+          "dato": "2027-01-23",
+          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-odense-bla-2027-01-23-tbd",
+          "kampstart_lokal": "2027-01-23T00:00",
+          "hjemme": "Odense Hvid",
+          "ude": "Odense blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-odense-hvid-esbjerg-hvid-2027-01-23-tbd",
           "dato": "2027-01-23",
           "kilde": "https://boxplay.app/da/game/dk-odense-hvid-esbjerg-hvid-2027-01-23-tbd",
@@ -9656,6 +9668,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-herning-hvid-herning-bla-2027-01-23-tbd",
+          "dato": "2027-01-23",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-bla-2027-01-23-tbd",
+          "kampstart_lokal": "2027-01-23T00:00",
+          "hjemme": "Herning Hvid",
+          "ude": "Herning Blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-odense-hvid-esbjerg-bla-2027-01-23-tbd",
           "dato": "2027-01-23",
           "kilde": "https://boxplay.app/da/game/dk-odense-hvid-esbjerg-bla-2027-01-23-tbd",
@@ -9668,12 +9692,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-herning-bla-2027-01-23-tbd",
+          "id": "dk-odense-hvid-esbjerg-rod-2027-01-23-tbd",
           "dato": "2027-01-23",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-bla-2027-01-23-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-esbjerg-rod-2027-01-23-tbd",
           "kampstart_lokal": "2027-01-23T00:00",
-          "hjemme": "Herning Hvid",
-          "ude": "Herning Blå",
+          "hjemme": "Odense Hvid",
+          "ude": "Esbjerg Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9704,24 +9728,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-odense-hvid-esbjerg-rod-2027-01-23-tbd",
-          "dato": "2027-01-23",
-          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-esbjerg-rod-2027-01-23-tbd",
-          "kampstart_lokal": "2027-01-23T00:00",
-          "hjemme": "Odense Hvid",
-          "ude": "Esbjerg Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-odense-hvid-odense-bla-2027-01-23-tbd",
-          "dato": "2027-01-23",
-          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-odense-bla-2027-01-23-tbd",
-          "kampstart_lokal": "2027-01-23T00:00",
-          "hjemme": "Odense Hvid",
-          "ude": "Odense blå",
+          "id": "dk-aalborg-hvid-arhus-rod-2027-01-24-tbd",
+          "dato": "2027-01-24",
+          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-arhus-rod-2027-01-24-tbd",
+          "kampstart_lokal": "2027-01-24T00:00",
+          "hjemme": "Aalborg Hvid",
+          "ude": "Århus Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9746,18 +9758,6 @@
           "kampstart_lokal": "2027-01-24T00:00",
           "hjemme": "Aalborg Hvid",
           "ude": "Frederikshavn rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-aalborg-hvid-arhus-rod-2027-01-24-tbd",
-          "dato": "2027-01-24",
-          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-arhus-rod-2027-01-24-tbd",
-          "kampstart_lokal": "2027-01-24T00:00",
-          "hjemme": "Aalborg Hvid",
-          "ude": "Århus Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9800,6 +9800,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-esbjerg-hvid-esbjerg-bla-2027-01-30-tbd",
+          "dato": "2027-01-30",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-esbjerg-bla-2027-01-30-tbd",
+          "kampstart_lokal": "2027-01-30T13:00",
+          "hjemme": "Esbjerg Hvid",
+          "ude": "Esbjerg blå",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-esbjerg-hvid-aalborg-bla-2027-01-30-tbd",
           "dato": "2027-01-30",
           "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-aalborg-bla-2027-01-30-tbd",
@@ -9818,18 +9830,6 @@
           "kampstart_lokal": "2027-01-30T13:00",
           "hjemme": "Esbjerg Hvid",
           "ude": "Esbjerg Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-esbjerg-hvid-esbjerg-bla-2027-01-30-tbd",
-          "dato": "2027-01-30",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-hvid-esbjerg-bla-2027-01-30-tbd",
-          "kampstart_lokal": "2027-01-30T13:00",
-          "hjemme": "Esbjerg Hvid",
-          "ude": "Esbjerg blå",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9860,24 +9860,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-vojens-hvid-arhus-rod-2027-01-30-tbd",
+          "id": "dk-vojens-hvid-odense-hvid-2027-01-30-tbd",
           "dato": "2027-01-30",
-          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-arhus-rod-2027-01-30-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-odense-hvid-2027-01-30-tbd",
           "kampstart_lokal": "2027-01-30T14:00",
           "hjemme": "Vojens Hvid",
-          "ude": "Århus Rød",
+          "ude": "Odense Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
           "periodekode": null
         },
         {
-          "id": "dk-vojens-hvid-odense-rod-2027-01-30-tbd",
+          "id": "dk-vojens-hvid-arhus-rod-2027-01-30-tbd",
           "dato": "2027-01-30",
-          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-odense-rod-2027-01-30-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-arhus-rod-2027-01-30-tbd",
           "kampstart_lokal": "2027-01-30T14:00",
           "hjemme": "Vojens Hvid",
-          "ude": "Odense Rød",
+          "ude": "Århus Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9896,18 +9896,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-vojens-hvid-arhus-hvid-2027-01-30-tbd",
-          "dato": "2027-01-30",
-          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-arhus-hvid-2027-01-30-tbd",
-          "kampstart_lokal": "2027-01-30T14:00",
-          "hjemme": "Vojens Hvid",
-          "ude": "Århus Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-vojens-hvid-vojens-rod-2027-01-30-tbd",
           "dato": "2027-01-30",
           "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-vojens-rod-2027-01-30-tbd",
@@ -9920,12 +9908,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-vojens-hvid-odense-hvid-2027-01-30-tbd",
+          "id": "dk-vojens-hvid-odense-rod-2027-01-30-tbd",
           "dato": "2027-01-30",
-          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-odense-hvid-2027-01-30-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-odense-rod-2027-01-30-tbd",
           "kampstart_lokal": "2027-01-30T14:00",
           "hjemme": "Vojens Hvid",
-          "ude": "Odense Hvid",
+          "ude": "Odense Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-vojens-hvid-arhus-hvid-2027-01-30-tbd",
+          "dato": "2027-01-30",
+          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-arhus-hvid-2027-01-30-tbd",
+          "kampstart_lokal": "2027-01-30T14:00",
+          "hjemme": "Vojens Hvid",
+          "ude": "Århus Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -9968,24 +9968,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-silkeborg-2027-01-31-tbd",
-          "dato": "2027-01-31",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-silkeborg-2027-01-31-tbd",
-          "kampstart_lokal": "2027-01-31T11:15",
-          "hjemme": "Herning Hvid",
-          "ude": "Silkeborg",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-herning-hvid-frederikshavn-rod-2027-01-31-tbd",
           "dato": "2027-01-31",
           "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-rod-2027-01-31-tbd",
           "kampstart_lokal": "2027-01-31T11:15",
           "hjemme": "Herning Hvid",
           "ude": "Frederikshavn rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herning-hvid-silkeborg-2027-01-31-tbd",
+          "dato": "2027-01-31",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-silkeborg-2027-01-31-tbd",
+          "kampstart_lokal": "2027-01-31T11:15",
+          "hjemme": "Herning Hvid",
+          "ude": "Silkeborg",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -10052,12 +10052,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-vojens-hvid-vojens-rod-2027-02-07-tbd",
+          "id": "dk-arhus-hvid-frederikshavn-hvid-2027-02-07-tbd",
           "dato": "2027-02-07",
-          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-vojens-rod-2027-02-07-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-arhus-hvid-frederikshavn-hvid-2027-02-07-tbd",
           "kampstart_lokal": "2027-02-07T00:00",
-          "hjemme": "Vojens Hvid",
-          "ude": "Vojens Rød",
+          "hjemme": "Århus Hvid",
+          "ude": "Frederikshavn hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -10070,6 +10070,18 @@
           "kampstart_lokal": "2027-02-07T00:00",
           "hjemme": "Vojens Hvid",
           "ude": "Herning Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-vojens-hvid-vojens-rod-2027-02-07-tbd",
+          "dato": "2027-02-07",
+          "kilde": "https://boxplay.app/da/game/dk-vojens-hvid-vojens-rod-2027-02-07-tbd",
+          "kampstart_lokal": "2027-02-07T00:00",
+          "hjemme": "Vojens Hvid",
+          "ude": "Vojens Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -10094,18 +10106,6 @@
           "kampstart_lokal": "2027-02-07T00:00",
           "hjemme": "Vojens Hvid",
           "ude": "Silkeborg",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-arhus-hvid-esbjerg-hvid-2027-02-07-tbd",
-          "dato": "2027-02-07",
-          "kilde": "https://boxplay.app/da/game/dk-arhus-hvid-esbjerg-hvid-2027-02-07-tbd",
-          "kampstart_lokal": "2027-02-07T00:00",
-          "hjemme": "Århus Hvid",
-          "ude": "Esbjerg Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -10166,7 +10166,7 @@
           "kilde": "https://boxplay.app/da/game/dk-rodovre-rogle-bk-2026-10-03-78004",
           "kampstart_lokal": "2026-10-03T14:45",
           "hjemme": "Rødovre",
-          "ude": "Rögle BK",
+          "ude": "Rogle BK",
           "status": "afsluttet",
           "mål_hjemme": 0,
           "mål_ude": 0,
@@ -10358,7 +10358,7 @@
           "kilde": "https://boxplay.app/da/game/dk-rungsted-rogle-bk-2027-01-09-tbd",
           "kampstart_lokal": "2027-01-09T15:00",
           "hjemme": "Rungsted",
-          "ude": "Rögle BK",
+          "ude": "Rogle BK",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -10406,7 +10406,7 @@
           "kilde": "https://boxplay.app/da/game/dk-rodovre-malmo-2027-02-13-tbd",
           "kampstart_lokal": "2027-02-13T14:45",
           "hjemme": "Rødovre",
-          "ude": "Malmö",
+          "ude": "Malmø",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -12682,18 +12682,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-frederikshavn-esbjerg-2026-12-20-tbd",
-          "dato": "2026-12-20",
-          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-esbjerg-2026-12-20-tbd",
-          "kampstart_lokal": "2026-12-20T13:15",
-          "hjemme": "Frederikshavn",
-          "ude": "Esbjerg",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-odense-arhus-silkeborg-2027-01-02-tbd",
           "dato": "2027-01-02",
           "kilde": "https://boxplay.app/da/game/dk-odense-arhus-silkeborg-2027-01-02-tbd",
@@ -13604,16 +13592,16 @@
           "periodekode": null
         },
         {
-          "id": "dk-gladsaxe-hvidovre-2026-12-11-tbd",
+          "id": "dk-gladsaxe-hvidovre-2026-12-11-77319",
           "dato": "2026-12-11",
-          "kilde": "https://boxplay.app/da/game/dk-gladsaxe-hvidovre-2026-12-11-tbd",
-          "kampstart_lokal": "2026-12-11T19:15",
+          "kilde": "https://boxplay.app/da/game/dk-gladsaxe-hvidovre-2026-12-11-77319",
+          "kampstart_lokal": null,
           "hjemme": "Gladsaxe",
           "ude": "Hvidovre",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
+          "status": "live",
+          "mål_hjemme": 2,
+          "mål_ude": 10,
+          "periodekode": "3. Period • 45:00"
         },
         {
           "id": "dk-falcons-gladsaxe-2026-12-13-tbd",
@@ -13676,6 +13664,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-rungsted-falcons-2026-12-24-tbd",
+          "dato": "2026-12-24",
+          "kilde": "https://boxplay.app/da/game/dk-rungsted-falcons-2026-12-24-tbd",
+          "kampstart_lokal": "2026-12-24T00:00",
+          "hjemme": "Rungsted",
+          "ude": "Falcons",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-amager-falcons-2026-12-24-tbd",
           "dato": "2026-12-24",
           "kilde": "https://boxplay.app/da/game/dk-amager-falcons-2026-12-24-tbd",
@@ -13712,12 +13712,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-falcons-amager-2026-12-24-tbd",
+          "id": "dk-rungsted-rodovre-2026-12-24-tbd",
           "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-falcons-amager-2026-12-24-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-rungsted-rodovre-2026-12-24-tbd",
           "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Falcons",
-          "ude": "Amager",
+          "hjemme": "Rungsted",
+          "ude": "Rødovre",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -13730,6 +13730,30 @@
           "kampstart_lokal": "2026-12-24T00:00",
           "hjemme": "Hvidovre",
           "ude": "Herlev",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-falcons-amager-2026-12-24-tbd",
+          "dato": "2026-12-24",
+          "kilde": "https://boxplay.app/da/game/dk-falcons-amager-2026-12-24-tbd",
+          "kampstart_lokal": "2026-12-24T00:00",
+          "hjemme": "Falcons",
+          "ude": "Amager",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-falcons-rodovre-2026-12-24-tbd",
+          "dato": "2026-12-24",
+          "kilde": "https://boxplay.app/da/game/dk-falcons-rodovre-2026-12-24-tbd",
+          "kampstart_lokal": "2026-12-24T00:00",
+          "hjemme": "Falcons",
+          "ude": "Rødovre",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -15414,7 +15438,7 @@
           "kilde": "https://boxplay.app/da/game/dk-ak-ishockey-malmo-2026-10-04-tbd",
           "kampstart_lokal": "2026-10-04T11:45",
           "hjemme": "AK Ishockey",
-          "ude": "Malmö",
+          "ude": "Malmø",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -15474,7 +15498,7 @@
           "kilde": "https://boxplay.app/da/game/dk-ak-ishockey-malmo-2026-11-15-tbd",
           "kampstart_lokal": "2026-11-15T10:45",
           "hjemme": "AK Ishockey",
-          "ude": "Malmö",
+          "ude": "Malmø",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -15486,7 +15510,7 @@
           "kilde": "https://boxplay.app/da/game/dk-falcons-rogle-bk-2026-11-27-tbd",
           "kampstart_lokal": "2026-11-27T18:30",
           "hjemme": "Falcons",
-          "ude": "Rögle BK",
+          "ude": "Rogle BK",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -15618,7 +15642,7 @@
           "kilde": "https://boxplay.app/da/game/dk-falcons-rogle-bk-2027-02-21-tbd",
           "kampstart_lokal": "2027-02-21T11:15",
           "hjemme": "Falcons",
-          "ude": "Rögle BK",
+          "ude": "Rogle BK",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -15642,7 +15666,7 @@
           "kilde": "https://boxplay.app/da/game/dk-falcons-rogle-bk-2027-04-04-tbd",
           "kampstart_lokal": "2027-04-04T11:15",
           "hjemme": "Falcons",
-          "ude": "Rögle BK",
+          "ude": "Rogle BK",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -15686,18 +15710,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-herlev-rungsted-2026-09-26-79076",
-          "dato": "2026-09-26",
-          "kilde": "https://boxplay.app/da/game/dk-herlev-rungsted-2026-09-26-79076",
-          "kampstart_lokal": "2026-09-26T09:50",
-          "hjemme": "Herlev",
-          "ude": "Rungsted",
-          "status": "afsluttet",
-          "mål_hjemme": 0,
-          "mål_ude": 10,
-          "periodekode": null
-        },
-        {
           "id": "dk-kha-mix-hold-2026-09-26-79075",
           "dato": "2026-09-26",
           "kilde": "https://boxplay.app/da/game/dk-kha-mix-hold-2026-09-26-79075",
@@ -15707,6 +15719,18 @@
           "status": "afsluttet",
           "mål_hjemme": 11,
           "mål_ude": 2,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herlev-rungsted-2026-09-26-79076",
+          "dato": "2026-09-26",
+          "kilde": "https://boxplay.app/da/game/dk-herlev-rungsted-2026-09-26-79076",
+          "kampstart_lokal": "2026-09-26T09:50",
+          "hjemme": "Herlev",
+          "ude": "Rungsted",
+          "status": "afsluttet",
+          "mål_hjemme": 0,
+          "mål_ude": 10,
           "periodekode": null
         },
         {
@@ -15992,7 +16016,7 @@
           "kilde": "https://boxplay.app/da/game/dk-ak-ishockey-rogle-bk-2027-02-13-tbd",
           "kampstart_lokal": "2027-02-13T18:15",
           "hjemme": "AK Ishockey",
-          "ude": "Rögle BK",
+          "ude": "Rogle BK",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -18687,18 +18711,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-rungsted-falcons-2026-12-24-tbd",
-          "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-rungsted-falcons-2026-12-24-tbd",
-          "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Rungsted",
-          "ude": "Falcons",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-rodovre-gentofte-2026-12-24-tbd",
           "dato": "2026-12-24",
           "kilde": "https://boxplay.app/da/game/dk-rodovre-gentofte-2026-12-24-tbd",
@@ -18741,18 +18753,6 @@
           "kampstart_lokal": "2026-12-24T00:00",
           "hjemme": "Herlev",
           "ude": "Falcons",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-rungsted-rodovre-2026-12-24-tbd",
-          "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-rungsted-rodovre-2026-12-24-tbd",
-          "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Rungsted",
-          "ude": "Rødovre",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -18861,18 +18861,6 @@
           "kampstart_lokal": "2026-12-24T00:00",
           "hjemme": "Falcons",
           "ude": "Gentofte",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-falcons-rodovre-2026-12-24-tbd",
-          "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-falcons-rodovre-2026-12-24-tbd",
-          "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Falcons",
-          "ude": "Rødovre",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -20801,16 +20789,16 @@
           "periodekode": null
         },
         {
-          "id": "dk-rodovre-herlev-2026-12-11-tbd",
+          "id": "dk-rodovre-herlev-2026-12-11-76092",
           "dato": "2026-12-11",
-          "kilde": "https://boxplay.app/da/game/dk-rodovre-herlev-2026-12-11-tbd",
-          "kampstart_lokal": "2026-12-11T19:30",
+          "kilde": "https://boxplay.app/da/game/dk-rodovre-herlev-2026-12-11-76092",
+          "kampstart_lokal": null,
           "hjemme": "Rødovre",
           "ude": "Herlev",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
+          "status": "live",
+          "mål_hjemme": 4,
+          "mål_ude": 2,
+          "periodekode": "3. Period • 60:00"
         },
         {
           "id": "dk-kha-herlev-2026-12-13-tbd",
@@ -21990,16 +21978,16 @@
           "periodekode": null
         },
         {
-          "id": "dk-aalborg-vojens-2026-12-11-tbd",
+          "id": "dk-aalborg-vojens-2026-12-11-75895",
           "dato": "2026-12-11",
-          "kilde": "https://boxplay.app/da/game/dk-aalborg-vojens-2026-12-11-tbd",
-          "kampstart_lokal": "2026-12-11T19:00",
+          "kilde": "https://boxplay.app/da/game/dk-aalborg-vojens-2026-12-11-75895",
+          "kampstart_lokal": null,
           "hjemme": "Aalborg",
           "ude": "Vojens",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
+          "status": "live",
+          "mål_hjemme": 4,
+          "mål_ude": 3,
+          "periodekode": "3. Period • 60:00"
         },
         {
           "id": "dk-odense-aalborg-2026-12-12-tbd",
@@ -22104,6 +22092,18 @@
           "kampstart_lokal": "2026-12-20T13:15",
           "hjemme": "Herning",
           "ude": "Vojens",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-frederikshavn-esbjerg-2026-12-20-tbd",
+          "dato": "2026-12-20",
+          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-esbjerg-2026-12-20-tbd",
+          "kampstart_lokal": "2026-12-20T13:30",
+          "hjemme": "Frederikshavn",
+          "ude": "Esbjerg",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -24610,18 +24610,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-frederikshavn-hvid-2026-10-24-tbd",
-          "dato": "2026-10-24",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-hvid-2026-10-24-tbd",
-          "kampstart_lokal": "2026-10-24T12:45",
-          "hjemme": "Herning Hvid",
-          "ude": "Frederikshavn hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-herning-hvid-vojens-2026-10-24-tbd",
           "dato": "2026-10-24",
           "kilde": "https://boxplay.app/da/game/dk-herning-hvid-vojens-2026-10-24-tbd",
@@ -24634,12 +24622,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-herning-rod-2026-10-24-tbd",
+          "id": "dk-herning-hvid-frederikshavn-hvid-2026-10-24-tbd",
           "dato": "2026-10-24",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-rod-2026-10-24-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-hvid-2026-10-24-tbd",
           "kampstart_lokal": "2026-10-24T12:45",
           "hjemme": "Herning Hvid",
-          "ude": "Herning Rød",
+          "ude": "Frederikshavn hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -24664,6 +24652,18 @@
           "kampstart_lokal": "2026-10-24T12:45",
           "hjemme": "Herning Hvid",
           "ude": "Esbjerg",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herning-hvid-herning-rod-2026-10-24-tbd",
+          "dato": "2026-10-24",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-rod-2026-10-24-tbd",
+          "kampstart_lokal": "2026-10-24T12:45",
+          "hjemme": "Herning Hvid",
+          "ude": "Herning Rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -24934,18 +24934,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-frederikshavn-hvid-silkeborg-2026-12-12-tbd",
-          "dato": "2026-12-12",
-          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-silkeborg-2026-12-12-tbd",
-          "kampstart_lokal": "2026-12-12T13:00",
-          "hjemme": "Frederikshavn hvid",
-          "ude": "Silkeborg",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-frederikshavn-hvid-arhus-2026-12-12-tbd",
           "dato": "2026-12-12",
           "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-arhus-2026-12-12-tbd",
@@ -25012,6 +25000,18 @@
           "kampstart_lokal": "2026-12-12T13:00",
           "hjemme": "Esbjerg",
           "ude": "Herning Hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-frederikshavn-hvid-silkeborg-2026-12-12-tbd",
+          "dato": "2026-12-12",
+          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-hvid-silkeborg-2026-12-12-tbd",
+          "kampstart_lokal": "2026-12-12T13:00",
+          "hjemme": "Frederikshavn hvid",
+          "ude": "Silkeborg",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -25090,6 +25090,42 @@
           "periodekode": null
         },
         {
+          "id": "dk-herning-hvid-herning-rod-2026-12-19-tbd",
+          "dato": "2026-12-19",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-rod-2026-12-19-tbd",
+          "kampstart_lokal": "2026-12-19T11:00",
+          "hjemme": "Herning Hvid",
+          "ude": "Herning Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herning-hvid-frederikshavn-rod-2026-12-19-tbd",
+          "dato": "2026-12-19",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-rod-2026-12-19-tbd",
+          "kampstart_lokal": "2026-12-19T11:00",
+          "hjemme": "Herning Hvid",
+          "ude": "Frederikshavn rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herning-hvid-frederikshavn-hvid-2026-12-19-tbd",
+          "dato": "2026-12-19",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-hvid-2026-12-19-tbd",
+          "kampstart_lokal": "2026-12-19T11:00",
+          "hjemme": "Herning Hvid",
+          "ude": "Frederikshavn hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-herning-hvid-aalborg-rod-2026-12-19-tbd",
           "dato": "2026-12-19",
           "kilde": "https://boxplay.app/da/game/dk-herning-hvid-aalborg-rod-2026-12-19-tbd",
@@ -25114,36 +25150,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-hvid-herning-rod-2026-12-19-tbd",
-          "dato": "2026-12-19",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-herning-rod-2026-12-19-tbd",
-          "kampstart_lokal": "2026-12-19T12:00",
+          "id": "dk-herning-hvid-odense-hvid-2027-01-02-tbd",
+          "dato": "2027-01-02",
+          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-odense-hvid-2027-01-02-tbd",
+          "kampstart_lokal": "2027-01-02T12:45",
           "hjemme": "Herning Hvid",
-          "ude": "Herning Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-herning-hvid-frederikshavn-rod-2026-12-19-tbd",
-          "dato": "2026-12-19",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-rod-2026-12-19-tbd",
-          "kampstart_lokal": "2026-12-19T12:00",
-          "hjemme": "Herning Hvid",
-          "ude": "Frederikshavn rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-herning-hvid-frederikshavn-hvid-2026-12-19-tbd",
-          "dato": "2026-12-19",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-frederikshavn-hvid-2026-12-19-tbd",
-          "kampstart_lokal": "2026-12-19T12:00",
-          "hjemme": "Herning Hvid",
-          "ude": "Frederikshavn hvid",
+          "ude": "Odense Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -25192,18 +25204,6 @@
           "kampstart_lokal": "2027-01-02T12:45",
           "hjemme": "Herning Hvid",
           "ude": "Odense Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-herning-hvid-odense-hvid-2027-01-02-tbd",
-          "dato": "2027-01-02",
-          "kilde": "https://boxplay.app/da/game/dk-herning-hvid-odense-hvid-2027-01-02-tbd",
-          "kampstart_lokal": "2027-01-02T12:45",
-          "hjemme": "Herning Hvid",
-          "ude": "Odense Hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -25642,6 +25642,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-odense-hvid-odense-rod-2027-02-20-tbd",
+          "dato": "2027-02-20",
+          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-odense-rod-2027-02-20-tbd",
+          "kampstart_lokal": "2027-02-20T00:00",
+          "hjemme": "Odense Hvid",
+          "ude": "Odense Rød",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-odense-hvid-herning-rod-2027-02-20-tbd",
           "dato": "2027-02-20",
           "kilde": "https://boxplay.app/da/game/dk-odense-hvid-herning-rod-2027-02-20-tbd",
@@ -25666,24 +25678,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-odense-hvid-odense-rod-2027-02-20-tbd",
-          "dato": "2027-02-20",
-          "kilde": "https://boxplay.app/da/game/dk-odense-hvid-odense-rod-2027-02-20-tbd",
-          "kampstart_lokal": "2027-02-20T00:00",
-          "hjemme": "Odense Hvid",
-          "ude": "Odense Rød",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-odense-hvid-herning-hvid-2027-02-20-tbd",
           "dato": "2027-02-20",
           "kilde": "https://boxplay.app/da/game/dk-odense-hvid-herning-hvid-2027-02-20-tbd",
           "kampstart_lokal": "2027-02-20T00:00",
           "hjemme": "Odense Hvid",
           "ude": "Herning Hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-aalborg-hvid-frederikshavn-rod-2027-02-27-tbd",
+          "dato": "2027-02-27",
+          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-frederikshavn-rod-2027-02-27-tbd",
+          "kampstart_lokal": "2027-02-27T00:00",
+          "hjemme": "Aalborg Hvid",
+          "ude": "Frederikshavn rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -25720,18 +25732,6 @@
           "kampstart_lokal": "2027-02-27T00:00",
           "hjemme": "Aalborg Hvid",
           "ude": "Århus",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-aalborg-hvid-frederikshavn-rod-2027-02-27-tbd",
-          "dato": "2027-02-27",
-          "kilde": "https://boxplay.app/da/game/dk-aalborg-hvid-frederikshavn-rod-2027-02-27-tbd",
-          "kampstart_lokal": "2027-02-27T00:00",
-          "hjemme": "Aalborg Hvid",
-          "ude": "Frederikshavn rød",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -25810,6 +25810,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-esbjerg-frederikshavn-hvid-2027-03-07-tbd",
+          "dato": "2027-03-07",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-frederikshavn-hvid-2027-03-07-tbd",
+          "kampstart_lokal": "2027-03-07T09:30",
+          "hjemme": "Esbjerg",
+          "ude": "Frederikshavn hvid",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-esbjerg-frederikshavn-rod-2027-03-07-tbd",
           "dato": "2027-03-07",
           "kilde": "https://boxplay.app/da/game/dk-esbjerg-frederikshavn-rod-2027-03-07-tbd",
@@ -25828,18 +25840,6 @@
           "kampstart_lokal": "2027-03-07T09:30",
           "hjemme": "Esbjerg",
           "ude": "Aalborg Hvid",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-esbjerg-frederikshavn-hvid-2027-03-07-tbd",
-          "dato": "2027-03-07",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-frederikshavn-hvid-2027-03-07-tbd",
-          "kampstart_lokal": "2027-03-07T09:30",
-          "hjemme": "Esbjerg",
-          "ude": "Frederikshavn hvid",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -26123,18 +26123,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-falcons-gladsaxe-2026-12-24-tbd",
-          "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-falcons-gladsaxe-2026-12-24-tbd",
-          "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Falcons",
-          "ude": "Gladsaxe",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-ksf-falcons-2026-12-24-tbd",
           "dato": "2026-12-24",
           "kilde": "https://boxplay.app/da/game/dk-ksf-falcons-2026-12-24-tbd",
@@ -26152,6 +26140,18 @@
           "kilde": "https://boxplay.app/da/game/dk-ksf-gladsaxe-2026-12-24-tbd",
           "kampstart_lokal": "2026-12-24T00:00",
           "hjemme": "KSF",
+          "ude": "Gladsaxe",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-falcons-gladsaxe-2026-12-24-tbd",
+          "dato": "2026-12-24",
+          "kilde": "https://boxplay.app/da/game/dk-falcons-gladsaxe-2026-12-24-tbd",
+          "kampstart_lokal": "2026-12-24T00:00",
+          "hjemme": "Falcons",
           "ude": "Gladsaxe",
           "status": "planlagt",
           "mål_hjemme": null,
@@ -27583,18 +27583,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-odense-herlev-2026-10-11-76458",
-          "dato": "2026-10-11",
-          "kilde": "https://boxplay.app/da/game/dk-odense-herlev-2026-10-11-76458",
-          "kampstart_lokal": "2026-10-11T13:30",
-          "hjemme": "Odense",
-          "ude": "Herlev",
-          "status": "afsluttet",
-          "mål_hjemme": 4,
-          "mål_ude": 2,
-          "periodekode": null
-        },
-        {
           "id": "dk-herning-gladsaxe-2026-10-11-76457",
           "dato": "2026-10-11",
           "kilde": "https://boxplay.app/da/game/dk-herning-gladsaxe-2026-10-11-76457",
@@ -27603,6 +27591,18 @@
           "ude": "Gladsaxe",
           "status": "afsluttet",
           "mål_hjemme": 12,
+          "mål_ude": 2,
+          "periodekode": null
+        },
+        {
+          "id": "dk-odense-herlev-2026-10-11-76458",
+          "dato": "2026-10-11",
+          "kilde": "https://boxplay.app/da/game/dk-odense-herlev-2026-10-11-76458",
+          "kampstart_lokal": "2026-10-11T13:30",
+          "hjemme": "Odense",
+          "ude": "Herlev",
+          "status": "afsluttet",
+          "mål_hjemme": 4,
           "mål_ude": 2,
           "periodekode": null
         },
@@ -30004,6 +30004,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-arhus-aalborg-2026-12-24-tbd",
+          "dato": "2026-12-24",
+          "kilde": "https://boxplay.app/da/game/dk-arhus-aalborg-2026-12-24-tbd",
+          "kampstart_lokal": "2026-12-24T00:00",
+          "hjemme": "Århus",
+          "ude": "Aalborg",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-aalborg-silkeborg-2026-12-24-tbd",
           "dato": "2026-12-24",
           "kilde": "https://boxplay.app/da/game/dk-aalborg-silkeborg-2026-12-24-tbd",
@@ -30076,18 +30088,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-arhus-esbjerg-2026-12-24-tbd",
-          "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-arhus-esbjerg-2026-12-24-tbd",
-          "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Århus",
-          "ude": "Esbjerg",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-herning-silkeborg-2026-12-24-tbd",
           "dato": "2026-12-24",
           "kilde": "https://boxplay.app/da/game/dk-herning-silkeborg-2026-12-24-tbd",
@@ -30100,12 +30100,12 @@
           "periodekode": null
         },
         {
-          "id": "dk-arhus-aalborg-2026-12-24-tbd",
+          "id": "dk-arhus-esbjerg-2026-12-24-tbd",
           "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-arhus-aalborg-2026-12-24-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-arhus-esbjerg-2026-12-24-tbd",
           "kampstart_lokal": "2026-12-24T00:00",
           "hjemme": "Århus",
-          "ude": "Aalborg",
+          "ude": "Esbjerg",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -30855,16 +30855,16 @@
           "periodekode": null
         },
         {
-          "id": "dk-falcons-odense-2026-12-11-tbd",
+          "id": "dk-falcons-odense-2026-12-11-76533",
           "dato": "2026-12-11",
-          "kilde": "https://boxplay.app/da/game/dk-falcons-odense-2026-12-11-tbd",
-          "kampstart_lokal": "2026-12-11T20:00",
+          "kilde": "https://boxplay.app/da/game/dk-falcons-odense-2026-12-11-76533",
+          "kampstart_lokal": null,
           "hjemme": "Falcons",
           "ude": "Odense",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
+          "status": "live",
+          "mål_hjemme": 6,
+          "mål_ude": 1,
+          "periodekode": "3. Period • 60:00"
         },
         {
           "id": "dk-odense-silkeborg-2026-12-13-tbd",
@@ -30908,18 +30908,6 @@
           "kilde": "https://boxplay.app/da/game/dk-odense-silkeborg-2026-12-24-tbd",
           "kampstart_lokal": "2026-12-24T00:00",
           "hjemme": "Odense",
-          "ude": "Silkeborg",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-falcons-silkeborg-2026-12-24-tbd",
-          "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-falcons-silkeborg-2026-12-24-tbd",
-          "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Falcons",
           "ude": "Silkeborg",
           "status": "planlagt",
           "mål_hjemme": null,
@@ -31016,6 +31004,18 @@
           "kilde": "https://boxplay.app/da/game/dk-kha-silkeborg-2026-12-24-tbd",
           "kampstart_lokal": "2026-12-24T00:00",
           "hjemme": "KHA",
+          "ude": "Silkeborg",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-falcons-silkeborg-2026-12-24-tbd",
+          "dato": "2026-12-24",
+          "kilde": "https://boxplay.app/da/game/dk-falcons-silkeborg-2026-12-24-tbd",
+          "kampstart_lokal": "2026-12-24T00:00",
+          "hjemme": "Falcons",
           "ude": "Silkeborg",
           "status": "planlagt",
           "mål_hjemme": null,
@@ -32098,6 +32098,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-falcons-armadillos-2026-12-24-tbd",
+          "dato": "2026-12-24",
+          "kilde": "https://boxplay.app/da/game/dk-falcons-armadillos-2026-12-24-tbd",
+          "kampstart_lokal": "2026-12-24T00:00",
+          "hjemme": "Falcons",
+          "ude": "Armadillos",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-ksf-m1-low-flyers-2026-12-24-tbd",
           "dato": "2026-12-24",
           "kilde": "https://boxplay.app/da/game/dk-ksf-m1-low-flyers-2026-12-24-tbd",
@@ -32308,6 +32320,18 @@
           "kampstart_lokal": "2026-12-24T00:00",
           "hjemme": "Low Flyers",
           "ude": "Yetis",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-falcons-rodovre-black-bulls-2026-12-24-tbd",
+          "dato": "2026-12-24",
+          "kilde": "https://boxplay.app/da/game/dk-falcons-rodovre-black-bulls-2026-12-24-tbd",
+          "kampstart_lokal": "2026-12-24T00:00",
+          "hjemme": "Falcons",
+          "ude": "Rødovre Black Bulls",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -32602,18 +32626,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-falcons-armadillos-2026-12-24-tbd",
-          "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-falcons-armadillos-2026-12-24-tbd",
-          "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Falcons",
-          "ude": "Armadillos",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-rodovre-black-bulls-gladsaxe-yetis-2026-12-24-tbd",
           "dato": "2026-12-24",
           "kilde": "https://boxplay.app/da/game/dk-rodovre-black-bulls-gladsaxe-yetis-2026-12-24-tbd",
@@ -32638,11 +32650,11 @@
           "periodekode": null
         },
         {
-          "id": "dk-yetis-low-flyers-2026-12-24-tbd",
+          "id": "dk-armadillos-low-flyers-2026-12-24-tbd",
           "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-yetis-low-flyers-2026-12-24-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-armadillos-low-flyers-2026-12-24-tbd",
           "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Yetis",
+          "hjemme": "Armadillos",
           "ude": "Low Flyers",
           "status": "planlagt",
           "mål_hjemme": null,
@@ -32650,11 +32662,11 @@
           "periodekode": null
         },
         {
-          "id": "dk-armadillos-low-flyers-2026-12-24-tbd",
+          "id": "dk-yetis-low-flyers-2026-12-24-tbd",
           "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-armadillos-low-flyers-2026-12-24-tbd",
+          "kilde": "https://boxplay.app/da/game/dk-yetis-low-flyers-2026-12-24-tbd",
           "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Armadillos",
+          "hjemme": "Yetis",
           "ude": "Low Flyers",
           "status": "planlagt",
           "mål_hjemme": null,
@@ -32836,18 +32848,6 @@
           "kampstart_lokal": "2026-12-24T00:00",
           "hjemme": "Falcons",
           "ude": "KSF U23",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "dk-falcons-rodovre-black-bulls-2026-12-24-tbd",
-          "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-falcons-rodovre-black-bulls-2026-12-24-tbd",
-          "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Falcons",
-          "ude": "Rødovre Black Bulls",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
@@ -34677,6 +34677,18 @@
           "periodekode": null
         },
         {
+          "id": "dk-rungsted-falcons-2026-12-24-tbd",
+          "dato": "2026-12-24",
+          "kilde": "https://boxplay.app/da/game/dk-rungsted-falcons-2026-12-24-tbd",
+          "kampstart_lokal": "2026-12-24T00:00",
+          "hjemme": "Rungsted",
+          "ude": "Falcons",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "dk-herlev-gladiators-rodovre-2026-12-24-tbd",
           "dato": "2026-12-24",
           "kilde": "https://boxplay.app/da/game/dk-herlev-gladiators-rodovre-2026-12-24-tbd",
@@ -34749,18 +34761,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-yetis-gentofte-stars-2026-12-24-tbd",
-          "dato": "2026-12-24",
-          "kilde": "https://boxplay.app/da/game/dk-yetis-gentofte-stars-2026-12-24-tbd",
-          "kampstart_lokal": "2026-12-24T00:00",
-          "hjemme": "Yetis",
-          "ude": "Gentofte Stars",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-herlev-gladiators-yetis-2026-12-24-tbd",
           "dato": "2026-12-24",
           "kilde": "https://boxplay.app/da/game/dk-herlev-gladiators-yetis-2026-12-24-tbd",
@@ -34814,6 +34814,18 @@
           "kilde": "https://boxplay.app/da/game/dk-ksf-gentofte-stars-2026-12-24-tbd",
           "kampstart_lokal": "2026-12-24T00:00",
           "hjemme": "KSF",
+          "ude": "Gentofte Stars",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-yetis-gentofte-stars-2026-12-24-tbd",
+          "dato": "2026-12-24",
+          "kilde": "https://boxplay.app/da/game/dk-yetis-gentofte-stars-2026-12-24-tbd",
+          "kampstart_lokal": "2026-12-24T00:00",
+          "hjemme": "Yetis",
           "ude": "Gentofte Stars",
           "status": "planlagt",
           "mål_hjemme": null,
