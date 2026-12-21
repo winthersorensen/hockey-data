@@ -1,5 +1,5 @@
 {
-  "hentet_utc": "2026-12-21T15:40:50+00:00",
+  "hentet_utc": "2026-12-21T22:23:45+00:00",
   "rækker": [
     {
       "id": "metal-ligaen",
@@ -9,8 +9,8 @@
       "kilde": "https://metalligaen.dk/",
       "kampkilde": "https://s3.dualstack.eu-west-1.amazonaws.com/den.hokejovyzapis.cz/league-matches/2026/1.json",
       "stillingskilde": "https://s3.dualstack.eu-west-1.amazonaws.com/den.hokejovyzapis.cz/table/2026/1.json",
-      "kampkilde_opdateret_utc": "2026-12-21T11:35:32+00:00",
-      "stillingskilde_opdateret_utc": "2026-12-20T16:26:06+00:00",
+      "kampkilde_opdateret_utc": "2026-12-21T20:16:32+00:00",
+      "stillingskilde_opdateret_utc": "2026-12-21T20:16:17+00:00",
       "kampe": [
         {
           "id": "528",
@@ -1542,10 +1542,10 @@
           "kampstart_lokal": "2026-12-21T19:00",
           "hjemme": "Rødovre Mighty Bulls",
           "ude": "Herning Blue Fox",
-          "status": "planlagt",
-          "kildestatus": "BEFORE_MATCH",
-          "mål_hjemme": null,
-          "mål_ude": null,
+          "status": "afsluttet",
+          "kildestatus": "AFTER_MATCH",
+          "mål_hjemme": 0,
+          "mål_ude": 4,
           "periodekode": null
         },
         {
@@ -1909,11 +1909,11 @@
           "periodekode": null
         },
         {
-          "id": "687",
+          "id": "688",
           "fase": "Metal Ligaen 2026/27",
           "kampstart_lokal": "2027-01-19T19:00",
-          "hjemme": "Frederikshavn White Hawks",
-          "ude": "Rungsted Seier Capital",
+          "hjemme": "Rødovre Mighty Bulls",
+          "ude": "Herning Blue Fox",
           "status": "planlagt",
           "kildestatus": "BEFORE_MATCH",
           "mål_hjemme": null,
@@ -1921,11 +1921,11 @@
           "periodekode": null
         },
         {
-          "id": "688",
+          "id": "687",
           "fase": "Metal Ligaen 2026/27",
-          "kampstart_lokal": "2027-01-19T19:00",
-          "hjemme": "Rødovre Mighty Bulls",
-          "ude": "Herning Blue Fox",
+          "kampstart_lokal": "2027-01-19T19:30",
+          "hjemme": "Rungsted Seier Capital",
+          "ude": "Frederikshavn White Hawks",
           "status": "planlagt",
           "kildestatus": "BEFORE_MATCH",
           "mål_hjemme": null,
@@ -2116,8 +2116,8 @@
           "id": "704",
           "fase": "Metal Ligaen 2026/27",
           "kampstart_lokal": "2027-01-29T19:30",
-          "hjemme": "Rungsted Seier Capital",
-          "ude": "Frederikshavn White Hawks",
+          "hjemme": "Frederikshavn White Hawks",
+          "ude": "Rungsted Seier Capital",
           "status": "planlagt",
           "kildestatus": "BEFORE_MATCH",
           "mål_hjemme": null,
@@ -2154,6 +2154,18 @@
           "kampstart_lokal": "2027-02-01T19:00",
           "hjemme": "Herlev Eagles",
           "ude": "Aalborg Pirates",
+          "status": "planlagt",
+          "kildestatus": "BEFORE_MATCH",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "723",
+          "fase": "Metal Ligaen 2026/27",
+          "kampstart_lokal": "2027-02-03T19:00",
+          "hjemme": "Aalborg Pirates",
+          "ude": "Odense Bulldogs",
           "status": "planlagt",
           "kildestatus": "BEFORE_MATCH",
           "mål_hjemme": null,
@@ -2353,18 +2365,6 @@
           "periodekode": null
         },
         {
-          "id": "723",
-          "fase": "Metal Ligaen 2026/27",
-          "kampstart_lokal": "2027-02-24T19:00",
-          "hjemme": "Aalborg Pirates",
-          "ude": "Odense Bulldogs",
-          "status": "planlagt",
-          "kildestatus": "BEFORE_MATCH",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "724",
           "fase": "Metal Ligaen 2026/27",
           "kampstart_lokal": "2027-02-25T19:00",
@@ -2461,6 +2461,18 @@
           "periodekode": null
         },
         {
+          "id": "735",
+          "fase": "Metal Ligaen 2026/27",
+          "kampstart_lokal": "2027-03-01T19:00",
+          "hjemme": "Aalborg Pirates",
+          "ude": "Rungsted Seier Capital",
+          "status": "planlagt",
+          "kildestatus": "BEFORE_MATCH",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
           "id": "732",
           "fase": "Metal Ligaen 2026/27",
           "kampstart_lokal": "2027-03-02T18:30",
@@ -2490,18 +2502,6 @@
           "kampstart_lokal": "2027-03-02T19:30",
           "hjemme": "Odense Bulldogs",
           "ude": "Rødovre Mighty Bulls",
-          "status": "planlagt",
-          "kildestatus": "BEFORE_MATCH",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
-          "id": "735",
-          "fase": "Metal Ligaen 2026/27",
-          "kampstart_lokal": "2027-03-03T19:00",
-          "hjemme": "Aalborg Pirates",
-          "ude": "Rungsted Seier Capital",
           "status": "planlagt",
           "kildestatus": "BEFORE_MATCH",
           "mål_hjemme": null,
@@ -2612,10 +2612,10 @@
             {
               "placering": 1,
               "hold": "Herning Blue Fox",
-              "kampe": 28,
-              "mål_for": 122,
+              "kampe": 29,
+              "mål_for": 126,
               "mål_imod": 41,
-              "point": 74
+              "point": 77
             },
             {
               "placering": 2,
@@ -2676,9 +2676,9 @@
             {
               "placering": 9,
               "hold": "Rødovre Mighty Bulls",
-              "kampe": 27,
+              "kampe": 28,
               "mål_for": 60,
-              "mål_imod": 108,
+              "mål_imod": 112,
               "point": 21
             }
           ]
@@ -27175,18 +27175,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-rungsted-esbjerg-2026-09-13-76488",
-          "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-rungsted-esbjerg-2026-09-13-76488",
-          "kampstart_lokal": "2026-09-13T12:35",
-          "hjemme": "Rungsted",
-          "ude": "Esbjerg",
-          "status": "afsluttet",
-          "mål_hjemme": 6,
-          "mål_ude": 4,
-          "periodekode": null
-        },
-        {
           "id": "dk-herlev-herning-2026-09-13-76490",
           "dato": "2026-09-13",
           "kilde": "https://boxplay.app/da/game/dk-herlev-herning-2026-09-13-76490",
@@ -27196,6 +27184,18 @@
           "status": "afsluttet",
           "mål_hjemme": 4,
           "mål_ude": 2,
+          "periodekode": null
+        },
+        {
+          "id": "dk-rungsted-esbjerg-2026-09-13-76488",
+          "dato": "2026-09-13",
+          "kilde": "https://boxplay.app/da/game/dk-rungsted-esbjerg-2026-09-13-76488",
+          "kampstart_lokal": "2026-09-13T12:35",
+          "hjemme": "Rungsted",
+          "ude": "Esbjerg",
+          "status": "afsluttet",
+          "mål_hjemme": 6,
+          "mål_ude": 4,
           "periodekode": null
         },
         {
@@ -28795,24 +28795,24 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-gladsaxe-2027-01-10-tbd",
-          "dato": "2027-01-10",
-          "kilde": "https://boxplay.app/da/game/dk-herning-gladsaxe-2027-01-10-tbd",
-          "kampstart_lokal": "2027-01-10T13:30",
-          "hjemme": "Herning",
-          "ude": "Gladsaxe",
-          "status": "planlagt",
-          "mål_hjemme": null,
-          "mål_ude": null,
-          "periodekode": null
-        },
-        {
           "id": "dk-frederikshavn-kha-2027-01-10-tbd",
           "dato": "2027-01-10",
           "kilde": "https://boxplay.app/da/game/dk-frederikshavn-kha-2027-01-10-tbd",
           "kampstart_lokal": "2027-01-10T13:30",
           "hjemme": "Frederikshavn",
           "ude": "KHA",
+          "status": "planlagt",
+          "mål_hjemme": null,
+          "mål_ude": null,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herning-gladsaxe-2027-01-10-tbd",
+          "dato": "2027-01-10",
+          "kilde": "https://boxplay.app/da/game/dk-herning-gladsaxe-2027-01-10-tbd",
+          "kampstart_lokal": "2027-01-10T13:30",
+          "hjemme": "Herning",
+          "ude": "Gladsaxe",
           "status": "planlagt",
           "mål_hjemme": null,
           "mål_ude": null,
