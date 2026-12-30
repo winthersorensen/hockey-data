@@ -1,5 +1,5 @@
 {
-  "hentet_utc": "2026-12-30T19:41:26+00:00",
+  "hentet_utc": "2026-12-30T21:03:36+00:00",
   "rækker": [
     {
       "id": "metal-ligaen",
@@ -9,8 +9,8 @@
       "kilde": "https://metalligaen.dk/",
       "kampkilde": "https://s3.dualstack.eu-west-1.amazonaws.com/den.hokejovyzapis.cz/league-matches/2026/1.json",
       "stillingskilde": "https://s3.dualstack.eu-west-1.amazonaws.com/den.hokejovyzapis.cz/table/2026/1.json",
-      "kampkilde_opdateret_utc": "2026-12-30T19:27:49+00:00",
-      "stillingskilde_opdateret_utc": "2026-12-30T19:27:17+00:00",
+      "kampkilde_opdateret_utc": "2026-12-30T20:46:08+00:00",
+      "stillingskilde_opdateret_utc": "2026-12-30T20:45:51+00:00",
       "kampe": [
         {
           "id": "528",
@@ -1674,11 +1674,11 @@
           "kampstart_lokal": "2026-12-30T19:00",
           "hjemme": "Herlev Eagles",
           "ude": "Rødovre Mighty Bulls",
-          "status": "live",
-          "kildestatus": "LIVE",
-          "mål_hjemme": 1,
-          "mål_ude": 1,
-          "periodekode": "2"
+          "status": "afsluttet",
+          "kildestatus": "AFTER_MATCH",
+          "mål_hjemme": 2,
+          "mål_ude": 3,
+          "periodekode": null
         },
         {
           "id": "669",
@@ -2661,9 +2661,9 @@
               "placering": 7,
               "hold": "Herlev Eagles",
               "kampe": 31,
-              "mål_for": 82,
-              "mål_imod": 89,
-              "point": 38
+              "mål_for": 83,
+              "mål_imod": 91,
+              "point": 37
             },
             {
               "placering": 8,
@@ -2677,9 +2677,9 @@
               "placering": 9,
               "hold": "Rødovre Mighty Bulls",
               "kampe": 30,
-              "mål_for": 63,
-              "mål_imod": 119,
-              "point": 22
+              "mål_for": 65,
+              "mål_imod": 120,
+              "point": 24
             }
           ]
         }
@@ -27115,18 +27115,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-herlev-odense-2026-09-12-76496",
-          "dato": "2026-09-12",
-          "kilde": "https://boxplay.app/da/game/dk-herlev-odense-2026-09-12-76496",
-          "kampstart_lokal": "2026-09-12T15:35",
-          "hjemme": "Herlev",
-          "ude": "Odense",
-          "status": "afsluttet",
-          "mål_hjemme": 5,
-          "mål_ude": 0,
-          "periodekode": null
-        },
-        {
           "id": "dk-rodovre-frederikshavn-2026-09-12-76491",
           "dato": "2026-09-12",
           "kilde": "https://boxplay.app/da/game/dk-rodovre-frederikshavn-2026-09-12-76491",
@@ -27135,6 +27123,18 @@
           "ude": "Frederikshavn",
           "status": "afsluttet",
           "mål_hjemme": 1,
+          "mål_ude": 0,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herlev-odense-2026-09-12-76496",
+          "dato": "2026-09-12",
+          "kilde": "https://boxplay.app/da/game/dk-herlev-odense-2026-09-12-76496",
+          "kampstart_lokal": "2026-09-12T15:35",
+          "hjemme": "Herlev",
+          "ude": "Odense",
+          "status": "afsluttet",
+          "mål_hjemme": 5,
           "mål_ude": 0,
           "periodekode": null
         },
@@ -27199,18 +27199,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-herlev-herning-2026-09-13-76490",
-          "dato": "2026-09-13",
-          "kilde": "https://boxplay.app/da/game/dk-herlev-herning-2026-09-13-76490",
-          "kampstart_lokal": "2026-09-13T12:35",
-          "hjemme": "Herlev",
-          "ude": "Herning",
-          "status": "afsluttet",
-          "mål_hjemme": 4,
-          "mål_ude": 2,
-          "periodekode": null
-        },
-        {
           "id": "dk-rodovre-aalborg-2026-09-13-76485",
           "dato": "2026-09-13",
           "kilde": "https://boxplay.app/da/game/dk-rodovre-aalborg-2026-09-13-76485",
@@ -27220,6 +27208,18 @@
           "status": "afsluttet",
           "mål_hjemme": 2,
           "mål_ude": 5,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herlev-herning-2026-09-13-76490",
+          "dato": "2026-09-13",
+          "kilde": "https://boxplay.app/da/game/dk-herlev-herning-2026-09-13-76490",
+          "kampstart_lokal": "2026-09-13T12:35",
+          "hjemme": "Herlev",
+          "ude": "Herning",
+          "status": "afsluttet",
+          "mål_hjemme": 4,
+          "mål_ude": 2,
           "periodekode": null
         },
         {
@@ -27655,18 +27655,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-herning-gladsaxe-2026-10-11-76457",
-          "dato": "2026-10-11",
-          "kilde": "https://boxplay.app/da/game/dk-herning-gladsaxe-2026-10-11-76457",
-          "kampstart_lokal": "2026-10-11T13:30",
-          "hjemme": "Herning",
-          "ude": "Gladsaxe",
-          "status": "afsluttet",
-          "mål_hjemme": 12,
-          "mål_ude": 2,
-          "periodekode": null
-        },
-        {
           "id": "dk-odense-herlev-2026-10-11-76458",
           "dato": "2026-10-11",
           "kilde": "https://boxplay.app/da/game/dk-odense-herlev-2026-10-11-76458",
@@ -27675,6 +27663,18 @@
           "ude": "Herlev",
           "status": "afsluttet",
           "mål_hjemme": 4,
+          "mål_ude": 2,
+          "periodekode": null
+        },
+        {
+          "id": "dk-herning-gladsaxe-2026-10-11-76457",
+          "dato": "2026-10-11",
+          "kilde": "https://boxplay.app/da/game/dk-herning-gladsaxe-2026-10-11-76457",
+          "kampstart_lokal": "2026-10-11T13:30",
+          "hjemme": "Herning",
+          "ude": "Gladsaxe",
+          "status": "afsluttet",
+          "mål_hjemme": 12,
           "mål_ude": 2,
           "periodekode": null
         },
@@ -27823,18 +27823,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-esbjerg-rodovre-2026-10-25-76439",
-          "dato": "2026-10-25",
-          "kilde": "https://boxplay.app/da/game/dk-esbjerg-rodovre-2026-10-25-76439",
-          "kampstart_lokal": "2026-10-25T12:30",
-          "hjemme": "Esbjerg",
-          "ude": "Rødovre",
-          "status": "afsluttet",
-          "mål_hjemme": 2,
-          "mål_ude": 5,
-          "periodekode": null
-        },
-        {
           "id": "dk-aalborg-gentofte-2026-10-25-76441",
           "dato": "2026-10-25",
           "kilde": "https://boxplay.app/da/game/dk-aalborg-gentofte-2026-10-25-76441",
@@ -27847,15 +27835,15 @@
           "periodekode": null
         },
         {
-          "id": "dk-frederikshavn-rungsted-2026-10-25-76442",
+          "id": "dk-esbjerg-rodovre-2026-10-25-76439",
           "dato": "2026-10-25",
-          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-rungsted-2026-10-25-76442",
-          "kampstart_lokal": "2026-10-25T13:30",
-          "hjemme": "Frederikshavn",
-          "ude": "Rungsted",
+          "kilde": "https://boxplay.app/da/game/dk-esbjerg-rodovre-2026-10-25-76439",
+          "kampstart_lokal": "2026-10-25T12:30",
+          "hjemme": "Esbjerg",
+          "ude": "Rødovre",
           "status": "afsluttet",
           "mål_hjemme": 2,
-          "mål_ude": 3,
+          "mål_ude": 5,
           "periodekode": null
         },
         {
@@ -27868,6 +27856,18 @@
           "status": "afsluttet",
           "mål_hjemme": 9,
           "mål_ude": 2,
+          "periodekode": null
+        },
+        {
+          "id": "dk-frederikshavn-rungsted-2026-10-25-76442",
+          "dato": "2026-10-25",
+          "kilde": "https://boxplay.app/da/game/dk-frederikshavn-rungsted-2026-10-25-76442",
+          "kampstart_lokal": "2026-10-25T13:30",
+          "hjemme": "Frederikshavn",
+          "ude": "Rungsted",
+          "status": "afsluttet",
+          "mål_hjemme": 2,
+          "mål_ude": 3,
           "periodekode": null
         },
         {
@@ -28111,18 +28111,6 @@
           "periodekode": null
         },
         {
-          "id": "dk-rodovre-odense-2026-11-15-76426",
-          "dato": "2026-11-15",
-          "kilde": "https://boxplay.app/da/game/dk-rodovre-odense-2026-11-15-76426",
-          "kampstart_lokal": "2026-11-15T12:35",
-          "hjemme": "Rødovre",
-          "ude": "Odense",
-          "status": "afsluttet",
-          "mål_hjemme": 2,
-          "mål_ude": 4,
-          "periodekode": null
-        },
-        {
           "id": "dk-herlev-aalborg-2026-11-15-76424",
           "dato": "2026-11-15",
           "kilde": "https://boxplay.app/da/game/dk-herlev-aalborg-2026-11-15-76424",
@@ -28132,6 +28120,18 @@
           "status": "afsluttet",
           "mål_hjemme": 3,
           "mål_ude": 1,
+          "periodekode": null
+        },
+        {
+          "id": "dk-rodovre-odense-2026-11-15-76426",
+          "dato": "2026-11-15",
+          "kilde": "https://boxplay.app/da/game/dk-rodovre-odense-2026-11-15-76426",
+          "kampstart_lokal": "2026-11-15T12:35",
+          "hjemme": "Rødovre",
+          "ude": "Odense",
+          "status": "afsluttet",
+          "mål_hjemme": 2,
+          "mål_ude": 4,
           "periodekode": null
         },
         {
